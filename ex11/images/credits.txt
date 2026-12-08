@@ -1,0 +1,45 @@
+Nguồn và giấy phép ảnh — Bài 11
+
+Các ảnh được tải từ bản xem trước 1280px do Wikimedia Commons tạo và không được chỉnh sửa thêm tại máy. CSS chỉ cắt khung hiển thị bằng object-fit: cover.
+
+1-vinh-ha-long.jpg
+Tác phẩm: Ha Long Bay, Vietnam.jpg
+Tác giả: © Vyacheslav Argenberg
+Giấy phép: CC BY 4.0
+Liên kết giấy phép: https://creativecommons.org/licenses/by/4.0/
+Nguồn: https://commons.wikimedia.org/wiki/File:Ha_Long_Bay,_Vietnam.jpg
+
+2-son-doong.jpg
+Tác phẩm: Son Doong Cave DB (1).jpg
+Tác giả: Dave Bunnell
+Giấy phép: CC BY-SA 4.0
+Liên kết giấy phép: https://creativecommons.org/licenses/by-sa/4.0/
+Nguồn: https://commons.wikimedia.org/wiki/File:Son_Doong_Cave_DB_(1).jpg
+
+3-thac-ban-gioc.jpg
+Tác phẩm: Ban Gioc Waterfall - Trung Kanh District - Cao Bang Province - Vietnam - 10 (48119779296).jpg
+Tác giả: Adam Jones
+Giấy phép: CC BY-SA 2.0
+Liên kết giấy phép: https://creativecommons.org/licenses/by-sa/2.0/
+Nguồn: https://commons.wikimedia.org/wiki/File:Ban_Gioc_Waterfall_-_Trung_Kanh_District_-_Cao_Bang_Province_-_Vietnam_-_10_(48119779296).jpg
+
+4-fansipan.jpg
+Tác phẩm: Fansipan-vietnam.jpg
+Tác giả: Hadzunghiep
+Giấy phép: CC BY-SA 3.0
+Liên kết giấy phép: https://creativecommons.org/licenses/by-sa/3.0/
+Nguồn: https://commons.wikimedia.org/wiki/File:Fansipan-vietnam.jpg
+
+5-mekong.jpg
+Tác phẩm: Cai Rang floating market (15724707578).jpg
+Tác giả: Jean-Marc Astesana
+Giấy phép: CC BY-SA 2.0
+Liên kết giấy phép: https://creativecommons.org/licenses/by-sa/2.0/
+Nguồn: https://commons.wikimedia.org/wiki/File:Cai_Rang_floating_market_(15724707578).jpg
+
+6-phong-nha.jpg
+Tác phẩm: Phong Nha-Ke Bang cave3.jpg
+Tác giả: [Tycho] / Shansov.net
+Giấy phép: CC BY-SA 3.0
+Liên kết giấy phép: https://creativecommons.org/licenses/by-sa/3.0/
+Nguồn: https://commons.wikimedia.org/wiki/File:Phong_Nha-Ke_Bang_cave3.jpg
