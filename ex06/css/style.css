@@ -1,0 +1,119 @@
+/* Cài đặt chung */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 30px 16px;
+    background: #faf3e0;
+    color: #222222;
+    font-family: Arial, "Segoe UI", sans-serif;
+}
+
+/* Khung bài */
+.bai-viet {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Tiêu đề */
+.bai-viet h1 {
+    margin: 0 0 22px;
+    color: #e65100;
+    font-size: 26px;
+    line-height: 1.2;
+    text-align: center;
+}
+
+/* Bố cục hai cột */
+.bo-cuc {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 24px;
+    align-items: center;
+}
+
+.cot-anh {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cot-anh img {
+    display: block;
+    width: 220px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Bảng dữ liệu */
+.cot-bang {
+    min-width: 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    font-size: 15px;
+}
+
+thead th {
+    padding: 9px 12px;
+    background: #e65100;
+    color: #ffffff;
+    font-weight: 700;
+    text-align: left;
+}
+
+thead th:first-child,
+tbody td:first-child {
+    width: 60px;
+    text-align: center;
+}
+
+tbody td {
+    padding: 8px 12px;
+    border-bottom: 1px solid #e0d6c2;
+    line-height: 1.35;
+}
+
+tbody tr:nth-child(odd) {
+    background: #ffffff;
+}
+
+tbody tr:nth-child(even) {
+    background: #fdf8ef;
+}
+
+tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+/* Giao diện trên màn hình nhỏ */
+@media (max-width: 600px) {
+    body {
+        padding: 24px 12px;
+    }
+
+    .bai-viet h1 {
+        font-size: 24px;
+    }
+
+    .bo-cuc {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .cot-anh img {
+        width: 200px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+}
