@@ -1,0 +1,6 @@
+Nguồn bộ ảnh chữ số — Bài 13
+
+Bộ ảnh “Glowing” của JavaScript Bitmapped Clock được tải từ trang của F. Permadi, nơi tác giả cho phép sử dụng script và bitmap cho trang web.
+Nguồn: https://permadi.com/tutorial/jsclock/info.html
+
+Các ảnh 0.gif đến 9.gif được đổi tên thành 00.gif đến 09.gif để đúng quy chuẩn đề bài. Ảnh colon.gif được đổi tên thành haicham.gif; hiệu ứng nhấp nháy được bổ sung bằng CSS.

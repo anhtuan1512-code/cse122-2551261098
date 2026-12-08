@@ -1,0 +1,143 @@
+/* Bài 13: Đồng hồ số điện tử thời gian thực */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+    margin: 0;
+    padding: 30px 16px;
+    align-items: center;
+    justify-content: center;
+    background: #e9edf2;
+    color: #263238;
+    font-family: Arial, "Segoe UI", sans-serif;
+}
+
+.khung-bai {
+    width: 620px;
+    max-width: 100%;
+    padding: 20px;
+    background: #f3f5f7;
+}
+
+.dong-ho {
+    display: flex;
+    min-height: 150px;
+    padding: 30px 22px;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    overflow: hidden;
+    background: #000000;
+    border-radius: 14px;
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.2);
+}
+
+.dong-ho img {
+    display: block;
+    flex: 0 0 auto;
+}
+
+.chu-so {
+    width: 48px;
+    height: 90px;
+}
+
+.hai-cham {
+    width: 32px;
+    height: 90px;
+    animation: nhap-nhay 1s steps(1, end) infinite;
+}
+
+.khung-loi-chao {
+    margin: 42px 28px 0;
+    padding: 18px 20px;
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 8px 22px rgba(15, 23, 42, 0.08);
+}
+
+.loi-chao {
+    margin: 0;
+    color: #C62828;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 52px;
+    line-height: 1.2;
+    text-align: center;
+}
+
+@keyframes nhap-nhay {
+    0%,
+    49% {
+        opacity: 1;
+    }
+
+    50%,
+    100% {
+        opacity: 0.12;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hai-cham {
+        animation: none;
+    }
+}
+
+@media (max-width: 520px) {
+    body {
+        padding: 16px 10px;
+        align-items: flex-start;
+    }
+
+    .khung-bai {
+        padding: 12px;
+    }
+
+    .dong-ho {
+        min-height: 112px;
+        padding: 22px 10px;
+        gap: 4px;
+    }
+
+    .chu-so {
+        width: 36px;
+        height: 67px;
+    }
+
+    .hai-cham {
+        width: 24px;
+        height: 67px;
+    }
+
+    .khung-loi-chao {
+        margin: 28px 10px 0;
+        padding: 16px 12px;
+    }
+
+    .loi-chao {
+        font-size: 38px;
+    }
+}
+
+@media (max-width: 360px) {
+    .dong-ho {
+        gap: 2px;
+    }
+
+    .chu-so {
+        width: 31px;
+        height: 58px;
+    }
+
+    .hai-cham {
+        width: 19px;
+        height: 58px;
+    }
+
+    .loi-chao {
+        font-size: 33px;
+    }
+}
