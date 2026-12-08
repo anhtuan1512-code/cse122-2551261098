@@ -1,0 +1,11 @@
+Rose.gif
+
+Original artwork: Natural rose with stem cut at an angle.svg
+Artist: SajoR. Additional contributors: Mathieu CHAINE, Chatsam, Ilzolende.
+Source: https://commons.wikimedia.org/wiki/File:Natural_rose_with_stem_cut_at_an_angle.svg
+License: Creative Commons Attribution-ShareAlike 2.5 Generic (CC BY-SA 2.5)
+https://creativecommons.org/licenses/by-sa/2.5/
+
+Changes: Rasterized and resized to a transparent GIF at 220 x 330 pixels.
+This GIF is distributed under the same CC BY-SA 2.5 license.
+The license applies to the image, not to the other files in this exercise.

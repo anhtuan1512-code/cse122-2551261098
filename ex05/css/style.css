@@ -1,0 +1,103 @@
+/* Cài đặt chung */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 36px 22px;
+    background-color: #ffffff;
+    color: #111111;
+    font-family: "Times New Roman", "DejaVu Serif", serif;
+}
+
+/* Khung bài giới thiệu */
+.bai-viet {
+    width: 100%;
+    max-width: 820px;
+    margin: 0 auto;
+}
+
+/* Tiêu đề công ty */
+.bai-viet h1 {
+    margin: 0 0 22px;
+    color: #c2185b;
+    font-size: 26px;
+    text-align: center;
+}
+
+/* Bố cục hai cột */
+.bo-cuc-2-cot {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 24px;
+}
+
+.cot-anh {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cot-anh img {
+    display: block;
+    width: 180px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Nhãn của từng mục */
+.nhan-muc {
+    display: inline-block;
+    margin: 0 0 6px;
+    padding: 4px 10px;
+    background-color: #ffc0cb;
+    color: #000000;
+    font-size: 16px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+/* Hai kiểu danh sách theo yêu cầu */
+.ds-vuong,
+.ds-tron {
+    margin: 0 0 18px;
+    padding-left: 26px;
+    line-height: 1.9;
+}
+
+.ds-vuong {
+    list-style-type: square;
+}
+
+.ds-tron {
+    list-style-type: circle;
+}
+
+/* Dòng bản quyền */
+.ban-quyen {
+    margin: 20px 0 0;
+    color: #0000ee;
+    text-align: center;
+    text-decoration: underline;
+}
+
+/* Giao diện trên màn hình nhỏ */
+@media (max-width: 600px) {
+    body {
+        padding: 24px 16px;
+    }
+
+    .bai-viet h1 {
+        font-size: 23px;
+    }
+
+    .bo-cuc-2-cot {
+        grid-template-columns: 1fr;
+    }
+
+    .cot-anh img {
+        width: 150px;
+    }
+}
