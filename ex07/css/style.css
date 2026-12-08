@@ -1,0 +1,123 @@
+/* Bài 07: Trang khuyến mãi dầu gội Double Rich */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 34px 16px;
+    background: #f3f5f7;
+    color: #222222;
+    font-family: Arial, "Segoe UI", sans-serif;
+}
+
+.khung-km {
+    width: 100%;
+    max-width: 860px;
+    margin: 0 auto;
+    overflow: hidden;
+    background: #ffffff;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.tieu-de-chinh {
+    padding: 14px;
+    background: #c8102e;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.dai-phu {
+    padding: 7px 12px;
+    background: #fbe3e8;
+    color: #c8102e;
+    font-size: 13px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.phan-than {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: stretch;
+}
+
+.cot {
+    min-width: 0;
+    padding: 14px 16px 18px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.cot + .cot {
+    border-left: 1px solid #c8102e;
+}
+
+.cot-trai {
+    overflow: auto;
+}
+
+.anh-san-pham {
+    float: right;
+    width: 112px;
+    max-width: 45%;
+    height: 132px;
+    margin: 0 0 10px 14px;
+    object-fit: cover;
+}
+
+.cot h2 {
+    margin: 0 0 5px;
+    color: #c8102e;
+    font-size: 14px;
+    line-height: 1.25;
+}
+
+.cot h2:not(:first-of-type) {
+    clear: both;
+    padding-top: 8px;
+}
+
+.cot ul,
+.cot ol {
+    margin: 0 0 12px;
+    padding-left: 22px;
+}
+
+.cot li {
+    margin: 0 0 7px;
+}
+
+.cot li::marker {
+    color: #c8102e;
+}
+
+.cot ol li::marker {
+    font-weight: 700;
+}
+
+.cot strong {
+    color: #c8102e;
+}
+
+@media (max-width: 620px) {
+    body {
+        padding: 22px 12px;
+    }
+
+    .phan-than {
+        grid-template-columns: 1fr;
+    }
+
+    .cot + .cot {
+        border-top: 1px solid #c8102e;
+        border-left: 0;
+    }
+
+    .cot {
+        padding: 14px 16px;
+    }
+}
