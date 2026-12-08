@@ -1,0 +1,181 @@
+/* Bài 08: Cổng thông tin chuyên mục */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 30px 16px;
+    background: #edf3f8;
+    color: #333333;
+    font-family: Arial, "Segoe UI", sans-serif;
+}
+
+.cong-thong-tin {
+    width: 100%;
+    max-width: 860px;
+    margin: 0 auto;
+    overflow: hidden;
+    background: #ffffff;
+    border: 7px solid #e5edf5;
+    box-shadow: 0 5px 18px rgba(37, 79, 111, 0.16);
+}
+
+.banner {
+    padding: 10px 14px 8px;
+    background: #ffffff;
+    border-bottom: 1px solid #d8e5ef;
+}
+
+.banner h1 {
+    margin: 0;
+    color: #1672bd;
+    font-size: 22px;
+    line-height: 1.2;
+}
+
+.bo-cuc {
+    display: grid;
+    grid-template-columns: 170px 1fr;
+    align-items: stretch;
+}
+
+.menu {
+    padding: 12px 10px 18px;
+    background: #f3f8fc;
+    border-right: 1px solid #dce8f1;
+}
+
+.nhan-menu {
+    margin: 0 0 7px;
+    color: #7c8d9a;
+    font-size: 9px;
+    letter-spacing: 0.04em;
+}
+
+.menu a {
+    display: block;
+    padding: 3px 2px;
+    color: #1672bd;
+    font-size: 12px;
+    line-height: 1.25;
+    text-decoration: none;
+}
+
+.menu a:hover,
+.menu a:focus-visible {
+    color: #0a4f89;
+    text-decoration: underline;
+}
+
+.noi-dung {
+    min-width: 0;
+    padding: 12px 14px 18px;
+}
+
+.chuyen-muc {
+    scroll-margin-top: 14px;
+}
+
+.chuyen-muc h2 {
+    margin: 0;
+    padding: 6px 10px;
+    background: #1478c9;
+    color: #ffffff;
+    font-size: 13px;
+    line-height: 1.2;
+}
+
+.bai-viet {
+    min-height: 96px;
+    padding: 11px 0 12px;
+    border-bottom: 1px solid #e3edf4;
+    font-size: 11px;
+    line-height: 1.45;
+}
+
+.bai-viet::after {
+    display: table;
+    clear: both;
+    content: "";
+}
+
+.bai-viet:last-child {
+    border-bottom: 0;
+}
+
+.bai-viet img {
+    float: right;
+    width: 140px;
+    height: 90px;
+    margin: 0 0 7px 14px;
+    object-fit: cover;
+    border-radius: 2px;
+}
+
+.bai-viet h3 {
+    margin: 0 0 4px;
+    color: #1672bd;
+    font-size: 12px;
+    line-height: 1.3;
+}
+
+.bai-viet p {
+    margin: 0;
+}
+
+.bai-viet ul {
+    margin: 4px 0 0;
+    padding-left: 18px;
+    list-style-type: square;
+}
+
+.bai-viet li {
+    margin: 2px 0;
+}
+
+.du-lich .bai-viet {
+    min-height: 0;
+}
+
+.ve-dau-trang {
+    display: inline-block;
+    margin-top: 12px;
+    color: #1672bd;
+    font-size: 11px;
+    text-decoration: underline;
+}
+
+@media (max-width: 620px) {
+    body {
+        padding: 18px 10px;
+    }
+
+    .bo-cuc {
+        grid-template-columns: 1fr;
+    }
+
+    .menu {
+        border-right: 0;
+        border-bottom: 1px solid #dce8f1;
+    }
+
+    .menu a {
+        display: inline-block;
+        margin-right: 12px;
+    }
+
+    .banner h1 {
+        font-size: 20px;
+    }
+
+    .bai-viet img {
+        width: 120px;
+        height: 78px;
+    }
+}
