@@ -1,0 +1,196 @@
+/* Bài 10: Biểu mẫu liên hệ khách hàng */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+    margin: 0;
+    padding: 40px 18px;
+    align-items: center;
+    justify-content: center;
+    background: #eef3f7;
+    color: #334155;
+    font-family: Arial, "Segoe UI", sans-serif;
+}
+
+.the-form {
+    width: 660px;
+    max-width: 100%;
+    overflow: hidden;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 12px 30px rgba(15, 45, 65, 0.14);
+}
+
+.the-form header {
+    padding: 20px 26px;
+    background: #0f766e;
+    color: #ffffff;
+}
+
+.the-form header h1 {
+    margin: 0;
+    font-size: 23px;
+    line-height: 1.25;
+}
+
+.the-form header p {
+    margin: 5px 0 0;
+    color: #e6fffb;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.the-form form {
+    padding: 26px;
+}
+
+.dong-2-cot {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.truong-form {
+    margin-bottom: 17px;
+}
+
+.truong-form label {
+    display: block;
+    margin-bottom: 7px;
+    color: #334155;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.truong-form input,
+.truong-form select,
+.truong-form textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    outline: none;
+    background: #ffffff;
+    color: #1e293b;
+    border-radius: 6px;
+    font: inherit;
+    font-size: 14px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.truong-form input,
+.truong-form select {
+    height: 42px;
+}
+
+.truong-form textarea {
+    min-height: 104px;
+    line-height: 1.5;
+    resize: vertical;
+}
+
+.truong-form input:focus,
+.truong-form select:focus,
+.truong-form textarea:focus {
+    border-color: #0f766e;
+    box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.14);
+}
+
+.dong-dong-y {
+    display: flex;
+    margin: 1px 0 22px;
+    align-items: center;
+    gap: 9px;
+    font-size: 13px;
+}
+
+.dong-dong-y input {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    accent-color: #0f766e;
+    cursor: pointer;
+}
+
+.dong-dong-y label {
+    cursor: pointer;
+    line-height: 1.4;
+}
+
+.nhom-nut {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.nhom-nut button {
+    min-height: 42px;
+    padding: 10px 20px;
+    border: 0;
+    border-radius: 6px;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.nut-gui {
+    background: #0f766e;
+    color: #ffffff;
+}
+
+.nut-gui:hover,
+.nut-gui:focus-visible {
+    background: #0b5f59;
+}
+
+.nut-nhap-lai {
+    background: #e2e8f0;
+    color: #475569;
+}
+
+.nut-nhap-lai:hover,
+.nut-nhap-lai:focus-visible {
+    background: #cbd5e1;
+}
+
+.nhom-nut button:active {
+    transform: translateY(1px);
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+        align-items: flex-start;
+    }
+
+    .the-form header,
+    .the-form form {
+        padding-right: 20px;
+        padding-left: 20px;
+    }
+
+    .dong-2-cot {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+}
+
+@media (max-width: 380px) {
+    body {
+        padding: 0;
+        background: #ffffff;
+    }
+
+    .the-form {
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+    .nhom-nut button {
+        flex: 1 1 auto;
+    }
+}
