@@ -1,0 +1,154 @@
+/* Bài 12: Ứng dụng in lịch theo ngày, tháng, năm */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+    margin: 0;
+    padding: 28px 20px;
+    align-items: center;
+    justify-content: center;
+    background-color: #f8fafc;
+    background-image: url("../images/Nen.gif");
+    background-repeat: repeat;
+    color: #263238;
+    font-family: Arial, "Segoe UI", sans-serif;
+}
+
+.khung-bai {
+    box-sizing: content-box;
+    width: 420px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.94);
+    border-radius: 10px;
+    box-shadow: 0 10px 28px rgba(35, 55, 75, 0.18);
+    text-align: center;
+}
+
+.to-lich {
+    padding: 17px 20px 15px;
+    border: 1px solid #ccc;
+    background: #ffffff;
+    border-radius: 8px;
+}
+
+.nam {
+    color: #C62828;
+    font-size: 14px;
+    line-height: 1.3;
+}
+
+.thang {
+    color: #1565C0;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+.ngay {
+    margin: 2px 0 0;
+    color: #C62828;
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.thu {
+    color: #1565C0;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+.chao {
+    margin: 16px 0;
+    color: #C62828;
+    font-size: 17px;
+    font-style: italic;
+    line-height: 1.4;
+}
+
+#form-lich {
+    display: flex;
+    padding: 13px 14px;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #1565C0;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.75);
+}
+
+.truong-nhap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.truong-nhap label {
+    font-size: 14px;
+    line-height: 1.2;
+}
+
+.truong-nhap input {
+    width: 68px;
+    height: 30px;
+    padding: 4px 6px;
+    border: 1px solid #cfd8dc;
+    outline: none;
+    background: #ffffff;
+    color: #263238;
+    border-radius: 4px;
+    font: inherit;
+    font-size: 13px;
+    text-align: center;
+}
+
+.truong-nhap input:focus {
+    border-color: #1565C0;
+    box-shadow: 0 0 0 2px rgba(21, 101, 192, 0.14);
+}
+
+#nam {
+    width: 72px;
+}
+
+#form-lich button {
+    min-width: 60px;
+    min-height: 50px;
+    padding: 7px 10px;
+    border: 0;
+    background: #546e7a;
+    color: #ffffff;
+    border-radius: 4px;
+    font: inherit;
+    font-size: 14px;
+    line-height: 1.15;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#form-lich button:hover,
+#form-lich button:focus-visible {
+    background: #37474f;
+}
+
+@media (max-width: 500px) {
+    body {
+        padding: 16px 12px;
+        align-items: flex-start;
+    }
+
+    .khung-bai {
+        box-sizing: border-box;
+        width: 100%;
+        padding: 16px;
+    }
+
+    #form-lich {
+        flex-wrap: wrap;
+    }
+}
