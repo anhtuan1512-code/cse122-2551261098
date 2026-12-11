@@ -1,4 +1,19 @@
 /* Bài 10: Biểu mẫu liên hệ khách hàng */
+:root {
+    --page-background: #eef3f7;
+    --surface-color: #ffffff;
+    --primary-color: #0f766e;
+    --primary-hover-color: #0b5f59;
+    --heading-subtext-color: #e6fffb;
+    --text-color: #334155;
+    --input-text-color: #1e293b;
+    --secondary-text-color: #475569;
+    --border-color: #cbd5e1;
+    --secondary-color: #e2e8f0;
+    --focus-shadow: 0 0 0 3px rgba(15, 118, 110, 0.14);
+    --card-shadow: 0 12px 30px rgba(15, 45, 65, 0.14);
+}
+
 * {
     box-sizing: border-box;
 }
@@ -10,95 +25,95 @@ body {
     padding: 40px 18px;
     align-items: center;
     justify-content: center;
-    background: #eef3f7;
-    color: #334155;
+    background: var(--page-background);
+    color: var(--text-color);
     font-family: Arial, "Segoe UI", sans-serif;
 }
 
-.the-form {
+.contact-card {
     width: 660px;
     max-width: 100%;
     overflow: hidden;
-    background: #ffffff;
+    background: var(--surface-color);
     border-radius: 12px;
-    box-shadow: 0 12px 30px rgba(15, 45, 65, 0.14);
+    box-shadow: var(--card-shadow);
 }
 
-.the-form header {
+.contact-card header {
     padding: 20px 26px;
-    background: #0f766e;
-    color: #ffffff;
+    background: var(--primary-color);
+    color: var(--surface-color);
 }
 
-.the-form header h1 {
+.contact-card header h1 {
     margin: 0;
     font-size: 23px;
     line-height: 1.25;
 }
 
-.the-form header p {
+.contact-card header p {
     margin: 5px 0 0;
-    color: #e6fffb;
+    color: var(--heading-subtext-color);
     font-size: 13px;
     line-height: 1.4;
 }
 
-.the-form form {
+.contact-card form {
     padding: 26px;
 }
 
-.dong-2-cot {
+.two-column-row {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 16px;
 }
 
-.truong-form {
+.form-field {
     margin-bottom: 17px;
 }
 
-.truong-form label {
+.form-field label {
     display: block;
     margin-bottom: 7px;
-    color: #334155;
+    color: var(--text-color);
     font-size: 13px;
     font-weight: 700;
 }
 
-.truong-form input,
-.truong-form select,
-.truong-form textarea {
+.form-field input,
+.form-field select,
+.form-field textarea {
     width: 100%;
     padding: 10px 12px;
-    border: 1px solid #cbd5e1;
+    border: 1px solid var(--border-color);
     outline: none;
-    background: #ffffff;
-    color: #1e293b;
+    background: var(--surface-color);
+    color: var(--input-text-color);
     border-radius: 6px;
     font: inherit;
     font-size: 14px;
     transition: border-color 0.2s, box-shadow 0.2s;
 }
 
-.truong-form input,
-.truong-form select {
+.form-field input,
+.form-field select {
     height: 42px;
 }
 
-.truong-form textarea {
+.form-field textarea {
     min-height: 104px;
     line-height: 1.5;
     resize: vertical;
 }
 
-.truong-form input:focus,
-.truong-form select:focus,
-.truong-form textarea:focus {
-    border-color: #0f766e;
-    box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.14);
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+    border-color: var(--primary-color);
+    box-shadow: var(--focus-shadow);
 }
 
-.dong-dong-y {
+.consent-row {
     display: flex;
     margin: 1px 0 22px;
     align-items: center;
@@ -106,26 +121,26 @@ body {
     font-size: 13px;
 }
 
-.dong-dong-y input {
+.consent-row input {
     width: 16px;
     height: 16px;
     margin: 0;
-    accent-color: #0f766e;
+    accent-color: var(--primary-color);
     cursor: pointer;
 }
 
-.dong-dong-y label {
+.consent-row label {
     cursor: pointer;
     line-height: 1.4;
 }
 
-.nhom-nut {
+.button-group {
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
 }
 
-.nhom-nut button {
+.button-group button {
     min-height: 42px;
     padding: 10px 20px;
     border: 0;
@@ -137,27 +152,27 @@ body {
     transition: background-color 0.2s, transform 0.2s;
 }
 
-.nut-gui {
-    background: #0f766e;
-    color: #ffffff;
+.submit-button {
+    background: var(--primary-color);
+    color: var(--surface-color);
 }
 
-.nut-gui:hover,
-.nut-gui:focus-visible {
-    background: #0b5f59;
+.submit-button:hover,
+.submit-button:focus-visible {
+    background: var(--primary-hover-color);
 }
 
-.nut-nhap-lai {
-    background: #e2e8f0;
-    color: #475569;
+.reset-button {
+    background: var(--secondary-color);
+    color: var(--secondary-text-color);
 }
 
-.nut-nhap-lai:hover,
-.nut-nhap-lai:focus-visible {
-    background: #cbd5e1;
+.reset-button:hover,
+.reset-button:focus-visible {
+    background: var(--border-color);
 }
 
-.nhom-nut button:active {
+.button-group button:active {
     transform: translateY(1px);
 }
 
@@ -167,13 +182,13 @@ body {
         align-items: flex-start;
     }
 
-    .the-form header,
-    .the-form form {
+    .contact-card header,
+    .contact-card form {
         padding-right: 20px;
         padding-left: 20px;
     }
 
-    .dong-2-cot {
+    .two-column-row {
         grid-template-columns: 1fr;
         gap: 0;
     }
@@ -182,15 +197,15 @@ body {
 @media (max-width: 380px) {
     body {
         padding: 0;
-        background: #ffffff;
+        background: var(--surface-color);
     }
 
-    .the-form {
+    .contact-card {
         border-radius: 0;
         box-shadow: none;
     }
 
-    .nhom-nut button {
+    .button-group button {
         flex: 1 1 auto;
     }
 }

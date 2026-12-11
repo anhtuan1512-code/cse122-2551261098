@@ -1,62 +1,66 @@
-const dongHo = document.getElementById("dong-ho");
-const gioChuc = document.getElementById("gio-chuc");
-const gioDonVi = document.getElementById("gio-don-vi");
-const phutChuc = document.getElementById("phut-chuc");
-const phutDonVi = document.getElementById("phut-don-vi");
-const giayChuc = document.getElementById("giay-chuc");
-const giayDonVi = document.getElementById("giay-don-vi");
-const loiChao = document.getElementById("loi-chao");
+const clockDisplay = document.getElementById("clock-display");
+const hourTens = document.getElementById("hour-tens");
+const hourOnes = document.getElementById("hour-ones");
+const minuteTens = document.getElementById("minute-tens");
+const minuteOnes = document.getElementById("minute-ones");
+const secondTens = document.getElementById("second-tens");
+const secondOnes = document.getElementById("second-ones");
+const greeting = document.getElementById("greeting");
 
-function duongDanAnhSo(chuSo) {
-    return `images/0${chuSo}.gif`;
+function getDigitImagePath(digit) {
+    return `images/0${digit}.gif`;
 }
 
-function hienThiHaiChuSo(n, anhChuc, anhDonVi) {
-    const hangChuc = Math.floor(n / 10);
-    const hangDonVi = n % 10;
+function displayTwoDigits(number, tensImage, onesImage) {
+    const tens = Math.floor(number / 10);
+    const ones = number % 10;
 
-    anhChuc.src = duongDanAnhSo(hangChuc);
-    anhChuc.alt = String(hangChuc);
-    anhDonVi.src = duongDanAnhSo(hangDonVi);
-    anhDonVi.alt = String(hangDonVi);
+    tensImage.src = getDigitImagePath(tens);
+    tensImage.alt = String(tens);
+    onesImage.src = getDigitImagePath(ones);
+    onesImage.alt = String(ones);
 }
 
-function layLoiChao(gio) {
-    if (gio < 12) {
+function getGreeting(hour) {
+    if (hour < 12) {
         return "Chào buổi sáng";
     }
 
-    if (gio < 18) {
+    if (hour < 18) {
         return "Chào buổi chiều";
     }
 
     return "Chào buổi tối";
 }
 
-function taiTruocAnhSo() {
-    for (let chuSo = 0; chuSo <= 9; chuSo += 1) {
-        const anh = new Image();
-        anh.src = duongDanAnhSo(chuSo);
+function preloadDigitImages() {
+    for (let digit = 0; digit <= 9; digit += 1) {
+        const image = new Image();
+        image.src = getDigitImagePath(digit);
     }
 }
 
-function capNhat() {
-    const bayGio = new Date();
-    const gio = bayGio.getHours();
-    const phut = bayGio.getMinutes();
-    const giay = bayGio.getSeconds();
+function updateClock() {
+    const now = new Date();
+    const hour = now.getHours();
+    const minute = now.getMinutes();
+    const second = now.getSeconds();
 
-    hienThiHaiChuSo(gio, gioChuc, gioDonVi);
-    hienThiHaiChuSo(phut, phutChuc, phutDonVi);
-    hienThiHaiChuSo(giay, giayChuc, giayDonVi);
+    displayTwoDigits(hour, hourTens, hourOnes);
+    displayTwoDigits(minute, minuteTens, minuteOnes);
+    displayTwoDigits(second, secondTens, secondOnes);
 
-    loiChao.textContent = layLoiChao(gio);
-    dongHo.setAttribute(
+    const nextGreeting = getGreeting(hour);
+    if (greeting.textContent !== nextGreeting) {
+        greeting.textContent = nextGreeting;
+    }
+
+    clockDisplay.setAttribute(
         "aria-label",
-        `Bây giờ là ${String(gio).padStart(2, "0")}:${String(phut).padStart(2, "0")}:${String(giay).padStart(2, "0")}`
+        `Bây giờ là ${String(hour).padStart(2, "0")}:${String(minute).padStart(2, "0")}:${String(second).padStart(2, "0")}`
     );
 }
 
-taiTruocAnhSo();
-capNhat();
-setInterval(capNhat, 1000);
+preloadDigitImages();
+updateClock();
+setInterval(updateClock, 1000);
