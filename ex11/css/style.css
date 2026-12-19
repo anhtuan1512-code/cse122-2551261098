@@ -1,4 +1,13 @@
 /* Bài 11: Thư viện ảnh danh thắng Việt Nam */
+:root {
+    --page-background: #0f172a;
+    --text-color: #e2e8f0;
+    --muted-text-color: #94a3b8;
+    --figure-background: #1e293b;
+    --caption-color: #cbd5e1;
+    --image-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
 * {
     box-sizing: border-box;
 }
@@ -6,40 +15,40 @@
 body {
     min-height: 100vh;
     margin: 0;
-    background: #0f172a;
-    color: #e2e8f0;
+    background: var(--page-background);
+    color: var(--text-color);
     font-family: Arial, "Segoe UI", sans-serif;
 }
 
-.thu-vien {
+.gallery {
     width: 1000px;
     max-width: 100%;
     margin: 0 auto;
     padding: 42px 24px 48px;
-    background: #0f172a;
-    color: #e2e8f0;
+    background: var(--page-background);
+    color: var(--text-color);
 }
 
-.tieu-de-thu-vien {
+.gallery-header {
     margin-bottom: 28px;
     text-align: center;
 }
 
-.tieu-de-thu-vien h1 {
+.gallery-header h1 {
     margin: 0;
-    color: #e2e8f0;
+    color: var(--text-color);
     font-size: 30px;
     line-height: 1.25;
 }
 
-.tieu-de-thu-vien p {
+.gallery-header p {
     margin: 8px 0 0;
-    color: #94a3b8;
+    color: var(--muted-text-color);
     font-size: 14px;
     line-height: 1.5;
 }
 
-.luoi-anh {
+.image-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 18px;
@@ -48,9 +57,9 @@ body {
 figure {
     margin: 0;
     overflow: hidden;
-    background: #1e293b;
+    background: var(--figure-background);
     border-radius: 10px;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    box-shadow: var(--image-shadow);
 }
 
 figure img {
@@ -67,31 +76,31 @@ figure:hover img {
 
 figcaption {
     padding: 10px 12px;
-    color: #cbd5e1;
+    color: var(--caption-color);
     font-size: 14px;
     line-height: 1.4;
 }
 
 @media (max-width: 900px) {
-    .luoi-anh {
+    .image-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
 @media (max-width: 600px) {
-    .thu-vien {
+    .gallery {
         padding: 30px 16px 36px;
     }
 
-    .tieu-de-thu-vien {
+    .gallery-header {
         margin-bottom: 22px;
     }
 
-    .tieu-de-thu-vien h1 {
+    .gallery-header h1 {
         font-size: 25px;
     }
 
-    .luoi-anh {
+    .image-grid {
         grid-template-columns: 1fr;
     }
 }

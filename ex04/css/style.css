@@ -1,3 +1,10 @@
+:root {
+    --page-background: #ffffff;
+    --text-color: #222222;
+    --primary-color: #1565c0;
+    --initial-color: #c62828;
+}
+
 /* Cài đặt chung */
 * {
     box-sizing: border-box;
@@ -6,36 +13,36 @@
 body {
     margin: 0;
     padding: 36px 22px;
-    background-color: #ffffff;
-    color: #222222;
+    background-color: var(--page-background);
+    color: var(--text-color);
     font-family: "Times New Roman", "DejaVu Serif", serif;
 }
 
 /* Khung bài giới thiệu */
-.bai-viet {
+.article {
     width: 100%;
     max-width: 900px;
     margin: 0 auto;
 }
 
 /* Tiêu đề hai dòng */
-.bai-viet h1 {
+.article h1 {
     margin: 0 0 16px;
-    color: #1565c0;
+    color: var(--primary-color);
     font-size: 26px;
     line-height: 1.15;
     text-align: center;
     text-transform: uppercase;
 }
 
-.bai-viet h1 span {
+.article h1 span {
     display: block;
     margin-top: 3px;
     font-size: 0.7em;
 }
 
 /* Ảnh toàn cảnh */
-.anh-banner {
+.hero-image {
     display: block;
     width: 100%;
     height: 280px;
@@ -46,7 +53,7 @@ body {
 }
 
 /* Nội dung bài viết */
-.doan-van {
+.article-paragraph {
     display: flow-root;
     margin: 0 0 12px;
     font-size: 16px;
@@ -54,21 +61,21 @@ body {
     text-align: justify;
 }
 
-.doan-van::first-letter {
+.article-paragraph::first-letter {
     float: left;
     padding: 0.1rem 0.35rem 0 0;
-    color: #c62828;
+    color: var(--initial-color);
     font-size: 3rem;
     font-weight: bold;
     line-height: 0.85;
 }
 
 /* Thanh chú thích */
-.thanh-tieu-de {
+.caption-bar {
     margin: 2px 0 12px;
     padding: 5px 10px;
-    background-color: #1565c0;
-    color: #ffffff;
+    background-color: var(--primary-color);
+    color: var(--page-background);
     font-size: 14px;
     line-height: 1.2;
     text-align: right;
@@ -80,15 +87,15 @@ body {
         padding: 24px 16px;
     }
 
-    .bai-viet h1 {
+    .article h1 {
         font-size: 24px;
     }
 
-    .anh-banner {
+    .hero-image {
         height: 180px;
     }
 
-    .doan-van {
+    .article-paragraph {
         font-size: 15px;
     }
 }

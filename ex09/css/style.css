@@ -1,4 +1,19 @@
 /* Bài 09: Trang hồ sơ cá nhân trực tuyến */
+:root {
+    --page-background: #eef3f8;
+    --text-color: #263648;
+    --surface-color: #ffffff;
+    --primary-color: #1565c0;
+    --primary-dark-color: #0d3f7a;
+    --sidebar-muted-color: #dcecff;
+    --divider-color: #e3ebf5;
+    --skill-background: #e8f2fd;
+    --muted-text-color: #7b8da1;
+    --resume-shadow: 0 12px 32px rgba(24, 54, 88, 0.16);
+    --avatar-shadow: 0 4px 14px rgba(0, 0, 0, 0.14);
+    --icon-border-color: rgba(255, 255, 255, 0.68);
+}
+
 * {
     box-sizing: border-box;
 }
@@ -10,32 +25,32 @@ body {
     padding: 40px 20px;
     align-items: center;
     justify-content: center;
-    background: #eef3f8;
-    color: #263648;
+    background: var(--page-background);
+    color: var(--text-color);
     font-family: Arial, "Segoe UI", sans-serif;
 }
 
-.the-cv {
+.resume-card {
     display: grid;
     width: 860px;
     max-width: 100%;
     grid-template-columns: 280px 1fr;
     overflow: hidden;
-    background: #ffffff;
+    background: var(--surface-color);
     border-radius: 12px;
-    box-shadow: 0 12px 32px rgba(24, 54, 88, 0.16);
+    box-shadow: var(--resume-shadow);
 }
 
-.cot-trai {
+.resume-sidebar {
     display: flex;
     padding: 46px 30px 40px;
     flex-direction: column;
     align-items: center;
-    background: linear-gradient(180deg, #1565C0, #0d3f7a);
-    color: #ffffff;
+    background: linear-gradient(180deg, var(--primary-color), var(--primary-dark-color));
+    color: var(--surface-color);
 }
 
-.thong-tin-ca-nhan {
+.profile-header {
     text-align: center;
 }
 
@@ -46,41 +61,41 @@ body {
     margin: 0 auto;
     align-items: center;
     justify-content: center;
-    background: #ffffff;
-    color: #1565C0;
+    background: var(--surface-color);
+    color: var(--primary-color);
     border-radius: 50%;
-    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.14);
+    box-shadow: var(--avatar-shadow);
     font-size: 34px;
     font-weight: 700;
     letter-spacing: 0.02em;
 }
 
-.cot-trai h1 {
+.resume-sidebar h1 {
     margin: 20px 0 6px;
     font-size: 23px;
     line-height: 1.25;
 }
 
-.chuc-danh {
+.role-title {
     margin: 0;
-    color: #dcecff;
+    color: var(--sidebar-muted-color);
     font-size: 14px;
 }
 
-.lien-he {
+.contact-details {
     width: 100%;
     margin-top: 38px;
     font-size: 13px;
     font-style: normal;
 }
 
-.lien-he ul {
+.contact-details ul {
     margin: 0;
     padding: 0;
     list-style: none;
 }
 
-.lien-he li {
+.contact-details li {
     display: grid;
     margin: 13px 0;
     grid-template-columns: 22px minmax(0, 1fr);
@@ -88,88 +103,88 @@ body {
     align-items: center;
 }
 
-.bieu-tuong {
+.contact-icon {
     display: flex;
     width: 20px;
     height: 20px;
     align-items: center;
     justify-content: center;
-    border: 1px solid rgba(255, 255, 255, 0.68);
+    border: 1px solid var(--icon-border-color);
     border-radius: 50%;
-    color: #ffffff;
+    color: var(--surface-color);
     font-size: 10px;
     font-weight: 700;
 }
 
-.lien-he a {
+.contact-details a {
     overflow-wrap: anywhere;
-    color: #ffffff;
+    color: var(--surface-color);
     text-decoration: none;
 }
 
-.lien-he a:hover,
-.lien-he a:focus-visible {
+.contact-details a:hover,
+.contact-details a:focus-visible {
     text-decoration: underline;
 }
 
-.cot-phai {
+.resume-main {
     padding: 38px 44px 40px;
-    background: #ffffff;
+    background: var(--surface-color);
 }
 
-.muc-cv + .muc-cv {
+.resume-section + .resume-section {
     margin-top: 25px;
 }
 
-.cot-phai h3 {
+.resume-main h3 {
     margin: 0 0 12px;
     padding-bottom: 8px;
-    border-bottom: 2px solid #e3ebf5;
-    color: #1565C0;
+    border-bottom: 2px solid var(--divider-color);
+    color: var(--primary-color);
     font-size: 17px;
     line-height: 1.2;
 }
 
-.cot-phai p {
+.resume-main p {
     margin: 0;
     font-size: 14px;
     line-height: 1.65;
 }
 
-.danh-sach-ky-nang {
+.skills-list {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
 }
 
-.ky-nang {
+.skill-tag {
     padding: 6px 12px;
-    background: #e8f2fd;
-    color: #1565C0;
+    background: var(--skill-background);
+    color: var(--primary-color);
     border-radius: 999px;
     font-size: 12px;
     font-weight: 600;
 }
 
-.lien-ket {
+.profile-links {
     display: flex;
     flex-wrap: wrap;
     gap: 6px;
-    color: #7b8da1;
+    color: var(--muted-text-color);
     font-size: 14px;
 }
 
-.lien-ket a {
-    color: #1565C0;
+.profile-links a {
+    color: var(--primary-color);
     text-underline-offset: 2px;
 }
 
-.lien-ket a:hover,
-.lien-ket a:focus-visible {
-    color: #0d3f7a;
+.profile-links a:hover,
+.profile-links a:focus-visible {
+    color: var(--primary-dark-color);
 }
 
-.an-noi-dung {
+.visually-hidden {
     position: absolute;
     width: 1px;
     height: 1px;
@@ -185,20 +200,20 @@ body {
         align-items: flex-start;
     }
 
-    .the-cv {
+    .resume-card {
         grid-template-columns: 1fr;
     }
 
-    .cot-trai {
+    .resume-sidebar {
         padding: 36px 26px 30px;
     }
 
-    .lien-he {
+    .contact-details {
         max-width: 340px;
         margin-top: 28px;
     }
 
-    .cot-phai {
+    .resume-main {
         padding: 32px 26px 36px;
     }
 }
@@ -206,15 +221,15 @@ body {
 @media (max-width: 420px) {
     body {
         padding: 0;
-        background: #ffffff;
+        background: var(--surface-color);
     }
 
-    .the-cv {
+    .resume-card {
         border-radius: 0;
         box-shadow: none;
     }
 
-    .cot-phai {
+    .resume-main {
         padding-right: 20px;
         padding-left: 20px;
     }

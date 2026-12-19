@@ -1,3 +1,12 @@
+:root {
+    --sky-blue: #7ec8e3;
+    --deep-blue: #0a5c8a;
+    --article-background: rgba(255, 255, 255, 0.95);
+    --accent-color: #0b3d5c;
+    --light-text: #ffffff;
+    --article-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
+}
+
 /* Cài đặt chung */
 * {
     box-sizing: border-box;
@@ -12,42 +21,42 @@ body {
     align-items: center;
     justify-content: center;
 
-    background: linear-gradient(180deg, #7ec8e3, #0a5c8a);
+    background: linear-gradient(180deg, var(--sky-blue), var(--deep-blue));
     font-family: "Times New Roman", "DejaVu Serif", serif;
     letter-spacing: normal;
     word-spacing: normal;
 }
 
 /* Khung bài giới thiệu */
-.bai-viet {
+.article-card {
     width: 820px;
     max-width: 100%;
     padding: 28px;
 
-    background: rgba(255, 255, 255, 0.95);
+    background: var(--article-background);
     border-radius: 10px;
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
+    box-shadow: var(--article-shadow);
 
     display: flow-root;
 }
 
 /* Tiêu đề */
-.bai-viet h1 {
+.article-card h1 {
     margin: 0 0 14px;
-    color: #0b3d5c;
+    color: var(--accent-color);
     font-size: 28px;
     line-height: 1.25;
     text-align: center;
 }
 
 /* Đoạn dẫn nhập */
-.sapo {
+.article-intro {
     margin: 0 0 18px;
     padding: 14px 18px;
 
-    background: #0b3d5c;
+    background: var(--accent-color);
     border-radius: 6px;
-    color: #ffffff;
+    color: var(--light-text);
 
     font-size: 16px;
     font-style: italic;
@@ -55,7 +64,7 @@ body {
 }
 
 /* Ảnh nổi bên phải hai đoạn thân bài */
-.anh-noi {
+.floating-image {
     width: 280px;
     max-width: 42%;
     float: right;
@@ -65,7 +74,7 @@ body {
 }
 
 /* Nội dung thân bài */
-.than-bai {
+.article-paragraph {
     margin: 0 0 10px;
     font-size: 16px;
     line-height: 1.7;
@@ -74,16 +83,16 @@ body {
     hyphens: none;
 }
 
-.than-bai:last-child {
+.article-paragraph:last-child {
     margin-bottom: 0;
 }
 
 /* Chữ cái đầu phóng to theo mẫu bài 03. */
-p.than-bai::first-letter {
+p.article-paragraph::first-letter {
     float: left;
     margin: 0.08em 0.15em 0 0;
     padding: 0;
-    color: #0b3d5c;
+    color: var(--accent-color);
     font-family: inherit;
     font-size: 3rem;
     font-weight: 700;
@@ -97,15 +106,15 @@ p.than-bai::first-letter {
         align-items: flex-start;
     }
 
-    .bai-viet {
+    .article-card {
         padding: 20px;
     }
 
-    .bai-viet h1 {
+    .article-card h1 {
         font-size: 23px;
     }
 
-    .anh-noi {
+    .floating-image {
         width: 100%;
         max-width: 100%;
         float: none;

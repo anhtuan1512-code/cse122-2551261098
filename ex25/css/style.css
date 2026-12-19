@@ -1,5 +1,9 @@
+:root {
+    --page-background: #f5f7fa;
+}
+
 body {
-    background-color: #f5f7fa;
+    background-color: var(--page-background);
 }
 
 .card-img-top {

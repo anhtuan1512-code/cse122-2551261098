@@ -1,3 +1,12 @@
+:root {
+    --page-background: #f2f2f2;
+    --gradient-start: #C9A227;
+    --gradient-end: #A8861B;
+    --light-text: #FFFFFF;
+    --image-border: rgba(255, 255, 255, 0.85);
+    --banner-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    --heading-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
 
 /* Cài đặt chung */
 * {
@@ -8,7 +17,7 @@ body {
     margin: 0;
     padding: 30px 16px;
     font-family: Arial, "Segoe UI", sans-serif;
-    background-color: #f2f2f2;
+    background-color: var(--page-background);
 }
 
 /* Khung quảng cáo */
@@ -19,13 +28,13 @@ body {
 
     background: linear-gradient(
         160deg,
-        #C9A227,
-        #A8861B
+        var(--gradient-start),
+        var(--gradient-end)
     );
 
-    color: #FFFFFF;
+    color: var(--light-text);
 
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    box-shadow: var(--banner-shadow);
 
     overflow: auto;
 }
@@ -34,9 +43,9 @@ body {
 .banner h1 {
     font-size: 26px;
     text-align: center;
-    color: #FFFFFF;
+    color: var(--light-text);
 
-    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+    text-shadow: var(--heading-shadow);
 
     margin-top: 0;
     margin-bottom: 12px;
@@ -47,20 +56,20 @@ body {
     font-size: 15px;
     line-height: 1.8;
     text-align: justify;
-    color: #FFFFFF;
+    color: var(--light-text);
     margin-top: 0;
     margin-bottom: 12px;
 }
 
 /* Ảnh Vạn Lý Trường Thành */
-.anh-noi {
+.floating-image {
     width: 260px;
     max-width: 45%;
     float: right;
 
     margin: 0 0 14px 18px;
 
-    border: 3px solid rgba(255, 255, 255, 0.85);
+    border: 3px solid var(--image-border);
     border-radius: 4px;
 }
 
@@ -79,7 +88,7 @@ body {
         font-size: 21px;
     }
 
-    .anh-noi {
+    .floating-image {
         float: none;
         display: block;
         width: 100%;

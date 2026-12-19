@@ -1,3 +1,12 @@
+:root {
+    --page-background: #f3f5f7;
+    --text-color: #222222;
+    --surface-color: #ffffff;
+    --accent-color: #c8102e;
+    --highlight-background: #fbe3e8;
+    --card-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
 /* Bài 07: Trang khuyến mãi dầu gội Double Rich */
 * {
     box-sizing: border-box;
@@ -7,60 +16,60 @@ body {
     min-height: 100vh;
     margin: 0;
     padding: 34px 16px;
-    background: #f3f5f7;
-    color: #222222;
+    background: var(--page-background);
+    color: var(--text-color);
     font-family: Arial, "Segoe UI", sans-serif;
 }
 
-.khung-km {
+.promotion-card {
     width: 100%;
     max-width: 860px;
     margin: 0 auto;
     overflow: hidden;
-    background: #ffffff;
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    background: var(--surface-color);
+    box-shadow: var(--card-shadow);
 }
 
-.tieu-de-chinh {
+.main-heading {
     padding: 14px;
-    background: #c8102e;
-    color: #ffffff;
+    background: var(--accent-color);
+    color: var(--surface-color);
     font-size: 16px;
     font-weight: 700;
     text-align: center;
 }
 
-.dai-phu {
+.subtitle-banner {
     padding: 7px 12px;
-    background: #fbe3e8;
-    color: #c8102e;
+    background: var(--highlight-background);
+    color: var(--accent-color);
     font-size: 13px;
     font-weight: 700;
     text-align: center;
 }
 
-.phan-than {
+.content-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
     align-items: stretch;
 }
 
-.cot {
+.column {
     min-width: 0;
     padding: 14px 16px 18px;
     font-size: 13px;
     line-height: 1.5;
 }
 
-.cot + .cot {
-    border-left: 1px solid #c8102e;
+.column + .column {
+    border-left: 1px solid var(--accent-color);
 }
 
-.cot-trai {
+.left-column {
     overflow: auto;
 }
 
-.anh-san-pham {
+.product-image {
     float: right;
     width: 112px;
     max-width: 45%;
@@ -69,38 +78,38 @@ body {
     object-fit: cover;
 }
 
-.cot h2 {
+.column h2 {
     margin: 0 0 5px;
-    color: #c8102e;
+    color: var(--accent-color);
     font-size: 14px;
     line-height: 1.25;
 }
 
-.cot h2:not(:first-of-type) {
+.column h2:not(:first-of-type) {
     clear: both;
     padding-top: 8px;
 }
 
-.cot ul,
-.cot ol {
+.column ul,
+.column ol {
     margin: 0 0 12px;
     padding-left: 22px;
 }
 
-.cot li {
+.column li {
     margin: 0 0 7px;
 }
 
-.cot li::marker {
-    color: #c8102e;
+.column li::marker {
+    color: var(--accent-color);
 }
 
-.cot ol li::marker {
+.column ol li::marker {
     font-weight: 700;
 }
 
-.cot strong {
-    color: #c8102e;
+.column strong {
+    color: var(--accent-color);
 }
 
 @media (max-width: 620px) {
@@ -108,16 +117,16 @@ body {
         padding: 22px 12px;
     }
 
-    .phan-than {
+    .content-grid {
         grid-template-columns: 1fr;
     }
 
-    .cot + .cot {
-        border-top: 1px solid #c8102e;
+    .column + .column {
+        border-top: 1px solid var(--accent-color);
         border-left: 0;
     }
 
-    .cot {
+    .column {
         padding: 14px 16px;
     }
 }

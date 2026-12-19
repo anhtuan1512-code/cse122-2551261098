@@ -5,10 +5,10 @@ const oNam = document.getElementById("nam");
 const ketQua = document.getElementById("ket-qua");
 const loiChao = document.getElementById("loi-chao");
 
-const hienThiNam = ketQua.querySelector(".nam");
-const hienThiThang = ketQua.querySelector(".thang");
-const hienThiNgay = ketQua.querySelector(".ngay");
-const hienThiThu = ketQua.querySelector(".thu");
+const hienThiNam = ketQua.querySelector(".year");
+const hienThiThang = ketQua.querySelector(".month");
+const hienThiNgay = ketQua.querySelector(".day");
+const hienThiThu = ketQua.querySelector(".weekday");
 
 const dinhDangThu = new Intl.DateTimeFormat("vi-VN", { weekday: "long" });
 

@@ -1,11 +1,11 @@
 
 /* 1. Khai báo biến CSS */
 :root {
-    --mau-nen: #FFFDE7;
-    --mau-vien: #9E9E9E;
-    --mau-hong: #FFD9E6;
-    --mau-do: #D40000;
-    --mau-xanh: #0033CC;
+    --poem-background: #FFFDE7;
+    --border-color: #9E9E9E;
+    --title-background: #FFD9E6;
+    --red-accent: #D40000;
+    --blue-accent: #0033CC;
 }
 
 /* 2. Căn giữa trang bằng Flexbox */
@@ -21,22 +21,22 @@ body {
 }
 
 /* 3. Khung chứa bài thơ */
-.khung-tho {
+.poem-card {
     width: 640px;
     max-width: calc(100% - 32px);
     box-sizing: border-box;
 
     padding: 24px;
-    background-color: var(--mau-nen);
-    border: 1px solid var(--mau-vien);
+    background-color: var(--poem-background);
+    border: 1px solid var(--border-color);
 
     text-align: center;
 }
 
 /* 4. Tiêu đề bài thơ */
 h1 {
-    color: var(--mau-do);
-    background-color: var(--mau-hong);
+    color: var(--red-accent);
+    background-color: var(--title-background);
 
     font-size: 26px;
     font-weight: bold;
@@ -53,19 +53,19 @@ p {
 }
 
 /* Khổ thơ màu xanh */
-.kho-xanh {
-    color: var(--mau-xanh);
+.blue-stanza {
+    color: var(--blue-accent);
 }
 
 /* Khổ thơ màu đỏ */
-.kho-do {
-    color: var(--mau-do);
+.red-stanza {
+    color: var(--red-accent);
 }
 
 /* 6. Đường kẻ ngang */
 hr {
     width: 55%;
     border: none;
-    border-top: 2px solid var(--mau-xanh);
+    border-top: 2px solid var(--blue-accent);
     margin: 20px auto;
 }
