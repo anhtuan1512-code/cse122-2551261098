@@ -19,6 +19,7 @@ Kho lưu các bài tập thực hành HTML, CSS và JavaScript của học phầ
 | [11](ex11/index.html) | Thư viện ảnh danh thắng Việt Nam |
 | [12](ex12/index.html) | Tra cứu lịch theo ngày, tháng, năm và lời chào theo thời gian |
 | [13](ex13/index.html) | Đồng hồ số thời gian thực bằng ảnh GIF |
+| [14](ex14/index.html) | Giới thiệu sáu kỳ quan thiên nhiên Việt Nam |
 | [25](ex25/index.html) | Trang giới thiệu du lịch dùng Bootstrap 5 |
 
 ## Cách chạy
@@ -40,7 +41,7 @@ Rồi truy cập `http://localhost:8000/ex13/`. Thay `ex13` bằng số bài kh�
 
 ## Cấu trúc thư mục
 
-Các bài có `index.html` và `css/style.css`. Bài 12, 13 có thêm `js/script.js`; ảnh dùng trong bài được đặt tại thư mục `images/` của chính bài đó.
+Các bài có `index.html` và `css/style.css`. Bài 12, 13, 14 có thêm `js/script.js`; ảnh dùng trong bài được đặt tại thư mục `images/` của chính bài đó.
 
 ## Tác giả
 
