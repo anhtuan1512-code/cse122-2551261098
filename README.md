@@ -1,32 +1,47 @@
-# CSE122 Web Development Exercises
+# Bài tập CSE122 — Thiết kế web
 
-## Description
+Kho lưu các bài tập thực hành HTML, CSS và JavaScript của học phần CSE122. Mỗi bài nằm trong một thư mục `exNN` riêng, với trang bắt đầu là `index.html`.
 
-This repository contains the exercises for the CSE122 web development course. Each exercise is stored in its own `exNN` directory and uses separate HTML and CSS files. Exercises that need client-side behavior also include a JavaScript file.
+## Danh sách bài tập
 
-Exercise 13 is a real-time digital clock. It displays the current time as six GIF digits in `hh:mm:ss` format, blinks the separators, and changes the greeting according to the time of day.
+| Bài | Nội dung |
+| --- | --- |
+| [01](ex01/index.html) | Trang thơ “Bốn mùa” |
+| [02](ex02/index.html) | Trang giới thiệu hành trình Trung Hoa |
+| [03](ex03/index.html) | Trang giới thiệu Vịnh Hạ Long |
+| [04](ex04/index.html) | Trang giới thiệu Đà Nẵng |
+| [05](ex05/index.html) | Trang thông tin công ty hoa tươi Nhân Ái |
+| [06](ex06/index.html) | Bảng các món ngon Hà Nội |
+| [07](ex07/index.html) | Trang khuyến mãi dầu gội Double Rich |
+| [08](ex08/index.html) | Cổng nội dung theo chủ đề |
+| [09](ex09/index.html) | Hồ sơ cá nhân dạng CV |
+| [10](ex10/index.html) | Biểu mẫu liên hệ |
+| [11](ex11/index.html) | Thư viện ảnh danh thắng Việt Nam |
+| [12](ex12/index.html) | Tra cứu lịch theo ngày, tháng, năm và lời chào theo thời gian |
+| [13](ex13/index.html) | Đồng hồ số thời gian thực bằng ảnh GIF |
+| [25](ex25/index.html) | Trang giới thiệu du lịch dùng Bootstrap 5 |
 
-## Installation
+## Cách chạy
 
-No packages or build tools are required. Clone the repository and enter its directory:
+Không cần cài đặt gói hay biên dịch. Tải kho về, sau đó mở `index.html` trong thư mục bài muốn xem bằng trình duyệt:
 
 ```bash
 git clone https://github.com/anhtuan1512-code/cse122-2551261098.git
 cd cse122-2551261098
 ```
 
-## Usage
-
-Open the `index.html` file inside an exercise directory in a web browser. For example, open `ex13/index.html` to run the real-time clock.
-
-You can also serve the whole repository locally:
+Ví dụ, mở `ex13/index.html` để xem đồng hồ số. Nếu muốn chạy qua máy chủ cục bộ, dùng:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Then visit `http://localhost:8000/ex13/`.
+Rồi truy cập `http://localhost:8000/ex13/`. Thay `ex13` bằng số bài khác để xem bài tương ứng. Bài 25 tải Bootstrap từ CDN nên cần kết nối Internet để hiển thị đầy đủ giao diện.
 
-## Author
+## Cấu trúc thư mục
 
-Anh Tuan — Student ID `2551261098`
+Các bài có `index.html` và `css/style.css`. Bài 12, 13 có thêm `js/script.js`; ảnh dùng trong bài được đặt tại thư mục `images/` của chính bài đó.
+
+## Tác giả
+
+Anh Tuan — mã sinh viên `2551261098`.
