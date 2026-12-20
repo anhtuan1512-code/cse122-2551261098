@@ -20,6 +20,7 @@ Kho lưu các bài tập thực hành HTML, CSS và JavaScript của học phầ
 | [12](ex12/index.html) | Tra cứu lịch theo ngày, tháng, năm và lời chào theo thời gian |
 | [13](ex13/index.html) | Đồng hồ số thời gian thực bằng ảnh GIF |
 | [14](ex14/index.html) | Giới thiệu sáu kỳ quan thiên nhiên Việt Nam |
+| [15](ex15/index.html) | Máy tính bỏ túi hỗ trợ nhập bằng chuột và bàn phím |
 | [25](ex25/index.html) | Trang giới thiệu du lịch dùng Bootstrap 5 |
 
 ## Cách chạy
@@ -39,9 +40,19 @@ python3 -m http.server 8000
 
 Rồi truy cập `http://localhost:8000/ex13/`. Thay `ex13` bằng số bài khác để xem bài tương ứng. Bài 25 tải Bootstrap từ CDN nên cần kết nối Internet để hiển thị đầy đủ giao diện.
 
+Ở Bài 15, nhập biểu thức bằng các phím trên màn hình hoặc bàn phím. Nhấn `Enter` để tính, `Escape` để xóa. Phím `%` thực hiện phép chia lấy dư.
+
+## Ảnh minh họa
+
+Ảnh Vịnh Hạ Long được dùng trong [Bài 14](ex14/index.html):
+
+<img src="ex14/images/1-vinh-ha-long.jpg" alt="Vịnh Hạ Long trong bài giới thiệu sáu kỳ quan thiên nhiên Việt Nam" width="480">
+
+[Nguồn và giấy phép ảnh](ex14/images/credits.txt).
+
 ## Cấu trúc thư mục
 
-Các bài có `index.html` và `css/style.css`. Bài 12, 13, 14 có thêm `js/script.js`; ảnh dùng trong bài được đặt tại thư mục `images/` của chính bài đó.
+Các bài có `index.html` và `css/style.css`. Bài 12–15 có thêm `js/script.js`; ảnh dùng trong bài được đặt tại thư mục `images/` của chính bài đó.
 
 ## Tác giả
 

@@ -1,0 +1,8 @@
+{
+  "name": "cse122-2551261098",
+  "private": true,
+  "description": "Bài tập HTML, CSS và JavaScript của học phần CSE122",
+  "scripts": {
+    "serve": "python3 -m http.server 8000"
+  }
+}
