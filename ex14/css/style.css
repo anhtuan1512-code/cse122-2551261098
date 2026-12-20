@@ -6,6 +6,7 @@
     --intro-text: #1b5e20;
     --intro-border: #c8e6c9;
     --card-border: #e6e6e6;
+    --card-accent: #2e7d32;
     --card-background: #ffffff;
     --body-text: #333333;
 }
@@ -61,9 +62,18 @@ body {
 .wonder-card {
     overflow: hidden;
     border: 1px solid var(--card-border);
-    border-bottom: 3px solid var(--header-background);
+    border-bottom: 3px solid var(--card-accent);
     border-radius: 8px;
     background: var(--card-background);
+}
+
+.wonder-card__image-link {
+    display: block;
+}
+
+.wonder-card__image-link:focus-visible {
+    outline: 3px solid var(--card-accent);
+    outline-offset: -3px;
 }
 
 .wonder-card__image {
@@ -88,6 +98,72 @@ body {
     margin: 0;
     font-size: 13px;
     line-height: 1.45;
+}
+
+.image-dialog {
+    width: min(900px, calc(100% - 32px));
+    max-height: calc(100dvh - 32px);
+    padding: 20px;
+    overflow: auto;
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    background: var(--card-background);
+    color: var(--body-text);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+.image-dialog::backdrop {
+    background: rgba(0, 0, 0, 0.78);
+}
+
+.image-dialog__close {
+    display: block;
+    margin: 0 0 12px auto;
+    padding: 8px 14px;
+    border: 0;
+    border-radius: 6px;
+    background: var(--header-background);
+    color: var(--header-text);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.image-dialog__close:focus-visible {
+    outline: 3px solid var(--card-accent);
+    outline-offset: 3px;
+}
+
+.image-dialog__image {
+    display: block;
+    max-width: 100%;
+    max-height: 65dvh;
+    margin: 0 auto;
+    object-fit: contain;
+}
+
+.image-dialog__title {
+    margin: 14px 0 6px;
+    color: var(--intro-text);
+    font-size: 20px;
+}
+
+.image-dialog__description {
+    margin: 0;
+    line-height: 1.5;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+        --page-background: #0b1812;
+        --intro-text: #a7f3d0;
+        --intro-border: #365543;
+        --card-border: #365543;
+        --card-accent: #4ade80;
+        --card-background: #17271d;
+        --body-text: #e9f3eb;
+    }
 }
 
 @media (max-width: 780px) {
