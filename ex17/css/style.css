@@ -1,0 +1,177 @@
+/* Bài 17: Kiểm tra dữ liệu biểu mẫu bằng JavaScript */
+:root {
+    --page-background: #fff7ed;
+    --card-background: #ffffff;
+    --card-border: #fed7aa;
+    --heading-color: #c2410c;
+    --text-color: #1f2937;
+    --muted-color: #6b7280;
+    --input-border: #cbd5e1;
+    --error-color: #dc2626;
+    --error-background: #fef2f2;
+    --success-color: #16a34a;
+    --button-background: #c2410c;
+    --button-text: #ffffff;
+    --focus-ring: #fb923c;
+    --card-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    background: var(--page-background);
+    color: var(--text-color);
+    font-family: Arial, "Segoe UI", sans-serif;
+}
+
+.register-page {
+    display: grid;
+    min-height: 100vh;
+    padding: 40px 16px;
+    place-items: start center;
+}
+
+.the-dk {
+    width: 560px;
+    max-width: 100%;
+    padding: 24px;
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    background: var(--card-background);
+    box-shadow: var(--card-shadow);
+}
+
+.form-header {
+    margin-bottom: 22px;
+}
+
+.form-header h1 {
+    margin: 0;
+    color: var(--heading-color);
+    font-size: 25px;
+    line-height: 1.2;
+}
+
+.form-header p {
+    margin: 7px 0 0;
+    color: var(--muted-color);
+    font-size: 14px;
+    line-height: 1.45;
+}
+
+.truong {
+    margin-bottom: 16px;
+}
+
+.truong label {
+    display: block;
+    margin-bottom: 7px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.truong input {
+    display: block;
+    width: 100%;
+    min-height: 42px;
+    padding: 10px 12px;
+    border: 2px solid var(--input-border);
+    border-radius: 7px;
+    outline: 0;
+    background: var(--card-background);
+    color: var(--text-color);
+    font: inherit;
+}
+
+.truong input::placeholder {
+    color: var(--muted-color);
+}
+
+.truong input:focus-visible {
+    outline: 3px solid var(--focus-ring);
+    outline-offset: 2px;
+}
+
+.truong input.loi {
+    border-color: var(--error-color);
+    background: var(--error-background);
+}
+
+.truong input.ok {
+    border-color: var(--success-color);
+    background: var(--card-background);
+}
+
+.thong-bao {
+    display: block;
+    min-height: 18px;
+    margin-top: 5px;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.thong-bao.tb-loi {
+    color: var(--error-color);
+}
+
+.thong-bao.tb-ok {
+    color: var(--success-color);
+}
+
+.submit-button {
+    display: block;
+    width: 100%;
+    padding: 11px 16px;
+    border: 0;
+    border-radius: 8px;
+    background: var(--button-background);
+    color: var(--button-text);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    filter: brightness(0.94);
+}
+
+.submit-button:focus-visible {
+    outline: 3px solid var(--focus-ring);
+    outline-offset: 3px;
+}
+
+.form-status {
+    margin: 14px 0 0;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.form-status:empty {
+    display: none;
+}
+
+.form-status.tb-loi {
+    color: var(--error-color);
+}
+
+.form-status.tb-ok {
+    color: var(--success-color);
+}
+
+@media (max-width: 480px) {
+    .register-page {
+        padding: 20px 12px;
+    }
+
+    .the-dk {
+        padding: 18px;
+    }
+
+    .form-header h1 {
+        font-size: 22px;
+    }
+}
