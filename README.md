@@ -21,6 +21,7 @@ Kho lưu các bài tập thực hành HTML, CSS và JavaScript của học phầ
 | [13](ex13/index.html) | Đồng hồ số thời gian thực bằng ảnh GIF |
 | [14](ex14/index.html) | Giới thiệu sáu kỳ quan thiên nhiên Việt Nam |
 | [15](ex15/index.html) | Máy tính bỏ túi hỗ trợ nhập bằng chuột và bàn phím |
+| [16](ex16/index.html) | Danh sách việc cần làm: thêm, hoàn thành, xóa và đếm việc còn lại |
 | [25](ex25/index.html) | Trang giới thiệu du lịch dùng Bootstrap 5 |
 
 ## Cách chạy
@@ -42,6 +43,8 @@ Rồi truy cập `http://localhost:8000/ex13/`. Thay `ex13` bằng số bài kh�
 
 Ở Bài 15, nhập biểu thức bằng các phím trên màn hình hoặc bàn phím. Nhấn `Enter` để tính, `Escape` để xóa. Phím `%` thực hiện phép chia lấy dư.
 
+Ở Bài 16, nhập tên việc rồi nhấn `Thêm` hoặc `Enter`; đánh dấu việc đã xong hoặc nhấn `Xóa` để bỏ việc. Số việc chưa hoàn thành tự cập nhật.
+
 ## Ảnh minh họa
 
 Ảnh Vịnh Hạ Long được dùng trong [Bài 14](ex14/index.html):
@@ -52,7 +55,7 @@ Rồi truy cập `http://localhost:8000/ex13/`. Thay `ex13` bằng số bài kh�
 
 ## Cấu trúc thư mục
 
-Các bài có `index.html` và `css/style.css`. Bài 12–15 có thêm `js/script.js`; ảnh dùng trong bài được đặt tại thư mục `images/` của chính bài đó.
+Các bài có `index.html` và `css/style.css`. Bài 12–16 có thêm `js/script.js`; ảnh dùng trong bài được đặt tại thư mục `images/` của chính bài đó.
 
 ## Tác giả
 
