@@ -147,6 +147,12 @@ if (typeof document !== "undefined") {
             resultDisplay.setAttribute("aria-label", error ? `Lỗi: ${description}` : `Kết quả: ${text}`);
         }
 
+        function animateResult() {
+            resultDisplay.classList.remove("is-updated");
+            void resultDisplay.offsetWidth;
+            resultDisplay.classList.add("is-updated");
+        }
+
         function updatePreview() {
             expressionDisplay.textContent = expression || "0";
             if (!expression) {
@@ -199,11 +205,13 @@ if (typeof document !== "undefined") {
             try {
                 lastValue = evaluateExpression(expression);
                 showResult(formatResult(lastValue));
+                animateResult();
                 justEvaluated = true;
             } catch (error) {
                 lastValue = null;
                 justEvaluated = false;
                 showResult("Lỗi", true, error.message);
+                animateResult();
             }
         }
 
