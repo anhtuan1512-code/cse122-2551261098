@@ -1,0 +1,122 @@
+:root {
+    --page-background: #ffffff;
+    --text-color: #222222;
+    --title-color: #c9a227;
+    --frame-color: #e07b00;
+    --place-color: #b3261e;
+    --caption-color: #616161;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--page-background);
+    color: var(--text-color);
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.page {
+    width: min(100%, 1040px);
+    margin: 0 auto;
+    padding: 40px 24px;
+}
+
+.destination {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.destination-photo {
+    margin: 0;
+}
+
+.destination-content {
+    min-width: 0;
+}
+
+.destination-photo img {
+    display: block;
+    width: 100%;
+    height: 290px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 8px 18px rgb(0 0 0 / 20%);
+}
+
+.destination-photo figcaption {
+    margin-top: 8px;
+    color: var(--caption-color);
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.destination-photo figcaption a {
+    color: inherit;
+}
+
+.destination-content h1 {
+    margin: 0 0 16px;
+    color: var(--title-color);
+    font-size: 28px;
+    line-height: 1.25;
+    text-shadow: 1px 1px 0 #fff4c9, 2px 3px 3px rgb(102 69 13 / 42%);
+}
+
+.story-box {
+    padding: 16px 20px;
+    border: 2px dashed var(--frame-color);
+    border-radius: 8px;
+}
+
+.story-box p {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+.story-box p + p {
+    margin-top: 14px;
+}
+
+.place-name {
+    color: var(--place-color);
+    font-weight: 700;
+}
+
+@media (max-width: 720px) {
+    .page {
+        padding: 28px 18px;
+    }
+
+    .destination {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .destination-photo {
+        width: min(100%, 480px);
+    }
+
+    .destination-photo img {
+        height: auto;
+    }
+
+    .story-box p {
+        text-align: left;
+    }
+}
+
+@media (max-width: 420px) {
+    .destination-content h1 {
+        font-size: 25px;
+    }
+
+    .story-box {
+        padding: 14px 16px;
+    }
+}
