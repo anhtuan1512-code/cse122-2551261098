@@ -23,24 +23,27 @@ Kho lưu các bài tập thực hành HTML, CSS và JavaScript của học phầ
 | [15](ex15/index.html) | Máy tính bỏ túi hỗ trợ nhập bằng chuột và bàn phím |
 | [16](ex16/index.html) | Danh sách việc cần làm: thêm, hoàn thành, xóa và đếm việc còn lại |
 | [17](ex17/index.html) | Biểu mẫu đăng ký với kiểm tra dữ liệu ngay khi nhập |
+| [18](ex18/index.html) | Bài viết “Bông điên điển” với bố cục Grid và danh sách ẩm thực hai cột |
 | [25](ex25/index.html) | Trang giới thiệu du lịch dùng Bootstrap 5 |
 
-## Cách chạy
+## Cài đặt
 
-Không cần cài đặt gói hay biên dịch. Tải kho về, sau đó mở `index.html` trong thư mục bài muốn xem bằng trình duyệt:
+Không cần cài đặt gói hay biên dịch. Tải kho về:
 
 ```bash
 git clone https://github.com/anhtuan1512-code/cse122-2551261098.git
 cd cse122-2551261098
 ```
 
-Ví dụ, mở `ex13/index.html` để xem đồng hồ số. Nếu muốn chạy qua máy chủ cục bộ, dùng:
+## Cách sử dụng
+
+Mở `index.html` trong thư mục bài muốn xem bằng trình duyệt. Ví dụ, mở `ex18/index.html` để xem bài viết “Bông điên điển”. Nếu muốn chạy qua máy chủ cục bộ, dùng:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Rồi truy cập `http://localhost:8000/ex13/`. Thay `ex13` bằng số bài khác để xem bài tương ứng. Bài 25 tải Bootstrap từ CDN nên cần kết nối Internet để hiển thị đầy đủ giao diện.
+Rồi truy cập `http://localhost:8000/ex18/`. Thay `ex18` bằng số bài khác để xem bài tương ứng. Bài 25 tải Bootstrap từ CDN nên cần kết nối Internet để hiển thị đầy đủ giao diện.
 
 Ở Bài 15, nhập biểu thức bằng các phím trên màn hình hoặc bàn phím. Nhấn `Enter` để tính, `Escape` để xóa. Phím `%` thực hiện phép chia lấy dư.
 
@@ -48,18 +51,26 @@ Rồi truy cập `http://localhost:8000/ex13/`. Thay `ex13` bằng số bài kh�
 
 Ở Bài 17, điền họ tên, email, mật khẩu và xác nhận mật khẩu. Biểu mẫu báo lỗi ngay dưới từng ô khi nhập và kiểm tra lại tất cả các ô khi nhấn `Đăng ký`.
 
+Ở Bài 18, bài viết có hai cột theo tỉ lệ 2:1; hộp “Hương vị miền Nam” chia danh sách thành hai cột. Trên màn hình nhỏ, nội dung tự xếp thành một cột.
+
 ## Ảnh minh họa
 
 Ảnh Vịnh Hạ Long được dùng trong [Bài 14](ex14/index.html):
 
-<img src="ex14/images/1-vinh-ha-long.jpg" alt="Vịnh Hạ Long trong bài giới thiệu sáu kỳ quan thiên nhiên Việt Nam" width="480">
+<img src="ex14/images/1-vinh-ha-long.jpg" alt="Vịnh Hạ Long trong bài giới thiệu sáu kỳ quan thiên nhiên Việt Nam" width="480" height="320">
 
 [Nguồn và giấy phép ảnh](ex14/images/credits.txt).
 
+Ảnh bông điên điển được dùng trong [Bài 18](ex18/index.html):
+
+<img src="ex18/images/Diendien.jpg" alt="Bông điên điển vàng trong bài viết mùa nước nổi" width="240" height="320">
+
+[Nguồn và giấy phép ảnh](ex18/images/credits.txt).
+
 ## Cấu trúc thư mục
 
-Các bài có `index.html` và `css/style.css`. Bài 12–17 có thêm `js/script.js`; ảnh dùng trong bài được đặt tại thư mục `images/` của chính bài đó.
+Các bài có `index.html` và `css/style.css`. Bài 12–17 có thêm `js/script.js`; ảnh dùng trong bài được đặt tại thư mục `images/` của chính bài đó. Bài 18 tuân theo cấu trúc `ex18/index.html`, `ex18/css/style.css` và `ex18/images/`.
 
-## Tác giả
+## Tác giả và liên hệ
 
-Anh Tuan — mã sinh viên `2551261098`.
+Anh Tuan — mã sinh viên `2551261098`. Liên hệ qua [GitHub anhtuan1512-code](https://github.com/anhtuan1512-code).
