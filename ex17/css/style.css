@@ -162,6 +162,16 @@ body {
     color: var(--success-color);
 }
 
+@media (max-width: 900px) {
+    .register-page {
+        padding: 32px 24px;
+    }
+
+    .the-dk {
+        width: min(100%, 620px);
+    }
+}
+
 @media (max-width: 480px) {
     .register-page {
         padding: 20px 12px;
@@ -173,5 +183,23 @@ body {
 
     .form-header h1 {
         font-size: 22px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+        --page-background: #111827;
+        --card-background: #1f2937;
+        --card-border: #475569;
+        --heading-color: #fdba74;
+        --text-color: #f9fafb;
+        --muted-color: #cbd5e1;
+        --input-border: #64748b;
+        --error-color: #fca5a5;
+        --error-background: #431c25;
+        --success-color: #86efac;
+        --focus-ring: #fdba74;
+        --card-shadow: 0 14px 34px rgba(0, 0, 0, 0.35);
     }
 }

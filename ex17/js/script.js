@@ -8,7 +8,9 @@ if (registrationForm) {
     }]));
     const formStatus = registrationForm.querySelector("#form-status");
     const checkedFields = new Set();
-    const emailPattern = /^[^\s@.]+(?:\.[^\s@.]+)*@[^\s@.]+(?:\.[^\s@.]+)*\.[^\s@.]{2,}$/;
+    const validationTimers = new Map();
+    const validationDelay = 180;
+    const emailPattern = /^[^\s@.]+(?:\.[^\s@.]+)*@(?:[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?\.)+[A-Za-z]{2,63}$/;
 
     function validationMessage(id) {
         const value = fields[id].input.value;
@@ -60,18 +62,52 @@ if (registrationForm) {
         formStatus.classList.remove("tb-loi", "tb-ok");
     }
 
+    function clearPendingValidations() {
+        validationTimers.forEach((timer) => clearTimeout(timer));
+        validationTimers.clear();
+    }
+
+    function scheduleValidation(id) {
+        if (!checkedFields.has(id)) {
+            return;
+        }
+        clearTimeout(validationTimers.get(id));
+        validationTimers.set(id, setTimeout(() => {
+            validationTimers.delete(id);
+            validateField(id);
+        }, validationDelay));
+    }
+
+    function resetFieldStates() {
+        clearPendingValidations();
+        checkedFields.clear();
+        fieldIds.forEach((id) => {
+            const { input, status } = fields[id];
+            input.classList.remove("loi", "ok");
+            input.removeAttribute("aria-invalid");
+            status.classList.remove("tb-loi", "tb-ok");
+            status.textContent = "";
+        });
+    }
+
     fieldIds.forEach((id) => {
         fields[id].input.addEventListener("input", () => {
             clearFormStatus();
-            validateField(id);
+            scheduleValidation(id);
             if (id === "password" && checkedFields.has("confirm-password")) {
-                validateField("confirm-password");
+                scheduleValidation("confirm-password");
             }
+        });
+        fields[id].input.addEventListener("blur", () => {
+            clearTimeout(validationTimers.get(id));
+            validationTimers.delete(id);
+            validateField(id);
         });
     });
 
     registrationForm.addEventListener("submit", (event) => {
         event.preventDefault();
+        clearPendingValidations();
         let firstInvalid = null;
         fieldIds.forEach((id) => {
             if (!validateField(id) && !firstInvalid) {
@@ -87,8 +123,10 @@ if (registrationForm) {
             return;
         }
 
+        registrationForm.reset();
+        resetFieldStates();
         formStatus.classList.remove("tb-loi");
         formStatus.classList.add("tb-ok");
-        formStatus.textContent = "Biểu mẫu hợp lệ. Đây là bản minh họa; dữ liệu chưa được gửi.";
+        formStatus.textContent = "Biểu mẫu hợp lệ. Các ô đã được đặt lại; đây là bản minh họa nên dữ liệu chưa được gửi.";
     });
 }
