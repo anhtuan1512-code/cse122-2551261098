@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Thử 13 hiệu ứng CSS3 và SVG trên ảnh hoa hồng.">
+    <title>Phòng thí nghiệm hiệu ứng ảnh CSS3 &amp; SVG</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <main class="laboratory" aria-labelledby="page-title">
+        <h1 class="visually-hidden" id="page-title">Phòng thí nghiệm hiệu ứng ảnh với CSS3 và SVG Filter</h1>
+
+        <svg class="svg-filters" xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" focusable="false">
+            <defs>
+                <filter id="song" x="-20%" y="-20%" width="140%" height="140%">
+                    <feTurbulence type="fractalNoise" baseFrequency="0.018 0.04" numOctaves="2" seed="4" result="noise"></feTurbulence>
+                    <feDisplacementMap in="SourceGraphic" in2="noise" scale="18" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+                </filter>
+            </defs>
+        </svg>
+
+        <figure class="khung-anh">
+            <div class="image-stage">
+                <img class="rose-image effect-gray" id="rose-image" src="images/hoahong.gif" alt="Hoa hồng" width="220" height="330" data-effect="gray">
+            </div>
+            <figcaption>Special For You</figcaption>
+        </figure>
+
+        <div class="thanh-nut" role="group" aria-label="Chọn hiệu ứng cho ảnh hoa hồng">
+            <div class="button-row">
+                <button class="effect-button is-active" type="button" data-effect="gray" aria-pressed="true">Gray</button>
+                <button class="effect-button" type="button" data-effect="xray" aria-pressed="false">Xray</button>
+                <button class="effect-button" type="button" data-effect="invert" aria-pressed="false">Invert</button>
+                <button class="effect-button" type="button" data-effect="flip-h" aria-pressed="false">FlipH</button>
+                <button class="effect-button" type="button" data-effect="flip-v" aria-pressed="false">FlipV</button>
+                <button class="effect-button" type="button" data-effect="glow" aria-pressed="false">Glow</button>
+                <button class="effect-button" type="button" data-effect="shadow" aria-pressed="false">Shadow</button>
+                <button class="effect-button" type="button" data-effect="bold-shadow" aria-pressed="false">Bold Shadow</button>
+            </div>
+            <div class="button-row">
+                <button class="effect-button" type="button" data-effect="drop-shadow" aria-pressed="false">DropShadow</button>
+                <button class="effect-button" type="button" data-effect="blur" aria-pressed="false">Blur</button>
+                <button class="effect-button" type="button" data-effect="wave" aria-pressed="false">Wave</button>
+                <button class="effect-button" type="button" data-effect="mask" aria-pressed="false">Mask</button>
+                <button class="effect-button" type="button" data-effect="alpha" aria-pressed="false">Alpha</button>
+            </div>
+        </div>
+
+        <p class="visually-hidden" id="effect-status" role="status" aria-live="polite">Đang áp dụng hiệu ứng Gray.</p>
+        <p class="image-credit">Ảnh hoa hồng: <a href="https://commons.wikimedia.org/wiki/File:Natural_rose_with_stem_cut_at_an_angle.svg">SajoR và các cộng tác viên</a> · <a href="https://creativecommons.org/licenses/by-sa/2.5/" rel="license">CC BY-SA 2.5</a></p>
+    </main>
+</body>
+</html>

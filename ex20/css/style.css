@@ -1,0 +1,240 @@
+:root {
+    --page-background: #eef1f4;
+    --lab-background: #0b1013;
+    --frame-background: #1c2226;
+    --button-background: #27343c;
+    --button-hover: #3b4d57;
+    --button-text: #eef4f8;
+    --button-active: #0d6efd;
+    --credit-text: #aebbc3;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 40px 16px;
+    background: var(--page-background);
+    font-family: Arial, "Segoe UI", sans-serif;
+}
+
+.laboratory {
+    width: min(100%, 920px);
+    margin: 0 auto;
+    padding: 24px 24px 18px;
+    border-radius: 12px;
+    background: var(--lab-background);
+    box-shadow: 0 18px 38px rgb(20 31 40 / 20%);
+    text-align: center;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.svg-filters {
+    position: absolute;
+    overflow: hidden;
+}
+
+.khung-anh {
+    display: grid;
+    justify-items: center;
+    gap: 10px;
+    width: min(100%, 310px);
+    margin: 0 auto;
+    padding: 16px 18px 14px;
+    border-radius: 12px;
+    background: var(--frame-background);
+}
+
+.image-stage {
+    display: grid;
+    width: 100%;
+    min-height: 260px;
+    place-items: center;
+    border-radius: 8px;
+    background: radial-gradient(circle, #344047 0%, var(--frame-background) 72%);
+}
+
+.rose-image {
+    --gray: 0;
+    --invert: 0;
+    --contrast: 1;
+    --blur: 0px;
+    --alpha: 1;
+    --shadow-one: 0px 0px 0px transparent;
+    --shadow-two: 0px 0px 0px transparent;
+    display: block;
+    width: min(100%, 180px);
+    height: auto;
+    filter: grayscale(var(--gray)) invert(var(--invert)) contrast(var(--contrast)) blur(var(--blur)) opacity(var(--alpha)) drop-shadow(var(--shadow-one)) drop-shadow(var(--shadow-two));
+    transform: scale(1);
+    transition: filter 350ms ease, transform 350ms ease, box-shadow 350ms ease;
+}
+
+.effect-gray {
+    --gray: 1;
+}
+
+.effect-xray {
+    --gray: 1;
+    --invert: 1;
+    --contrast: 1.4;
+}
+
+.effect-invert {
+    --invert: 1;
+}
+
+.effect-flip-h {
+    transform: scaleX(-1);
+}
+
+.effect-flip-v {
+    transform: scaleY(-1);
+}
+
+.effect-glow {
+    --shadow-one: 0px 0px 9px #ffe29a;
+    --shadow-two: 0px 0px 20px #f6a94c;
+}
+
+.effect-shadow {
+    box-shadow: 0 0 0 1px rgb(255 255 255 / 24%), 9px 11px 14px rgb(0 0 0 / 85%);
+}
+
+.effect-bold-shadow {
+    box-shadow: 0 0 0 1px rgb(255 255 255 / 40%), 13px 13px 0 #05080b, 18px 18px 8px rgb(0 0 0 / 85%);
+}
+
+.effect-drop-shadow {
+    --shadow-one: 12px 12px 7px rgb(255 172 90 / 82%);
+}
+
+.effect-blur {
+    --blur: 3px;
+}
+
+.effect-wave {
+    filter: url(#song);
+}
+
+.effect-mask {
+    -webkit-mask-image: radial-gradient(ellipse at 50% 42%, #000 34%, transparent 72%);
+    mask-image: radial-gradient(ellipse at 50% 42%, #000 34%, transparent 72%);
+}
+
+.effect-alpha {
+    --alpha: 0.38;
+}
+
+.rose-image.is-changing {
+    animation: effect-reveal 300ms ease-out;
+}
+
+@keyframes effect-reveal {
+    from { opacity: 0.55; }
+    to { opacity: 1; }
+}
+
+.khung-anh figcaption {
+    background: linear-gradient(110deg, #a9822a 5%, #fff4ae 45%, #d7a53d 76%, #8c6720 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    font-size: 22px;
+    font-style: italic;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.thanh-nut {
+    display: grid;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.button-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.effect-button {
+    min-height: 34px;
+    padding: 7px 11px;
+    border: 0;
+    border-radius: 5px;
+    background: var(--button-background);
+    color: var(--button-text);
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.effect-button:hover {
+    background: var(--button-hover);
+}
+
+.effect-button.is-active,
+.effect-button.is-active:hover {
+    background: var(--button-active);
+    color: #ffffff;
+}
+
+.effect-button:focus-visible {
+    outline: 3px solid #ffd66e;
+    outline-offset: 3px;
+}
+
+.image-credit {
+    margin: 18px 0 0;
+    color: var(--credit-text);
+    font-size: 11px;
+    line-height: 1.4;
+}
+
+.image-credit a {
+    color: inherit;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 18px 10px;
+    }
+
+    .laboratory {
+        padding: 18px 12px;
+    }
+
+    .khung-anh {
+        padding: 12px;
+    }
+
+    .effect-button {
+        min-height: 40px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .rose-image {
+        transition: none;
+    }
+
+    .rose-image.is-changing {
+        animation: none;
+    }
+}
