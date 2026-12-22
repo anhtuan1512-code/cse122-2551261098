@@ -22,8 +22,9 @@ Kho lưu các bài tập thực hành HTML, CSS và JavaScript của học phầ
 | [14](ex14/index.html) | Giới thiệu sáu kỳ quan thiên nhiên Việt Nam |
 | [15](ex15/index.html) | Máy tính bỏ túi hỗ trợ nhập bằng chuột và bàn phím |
 | [16](ex16/index.html) | Danh sách việc cần làm: thêm, hoàn thành, xóa và đếm việc còn lại |
-| [17](ex17/index.html) | Biểu mẫu đăng ký với kiểm tra dữ liệu ngay khi nhập |
+| [17](ex17/index.html) | Biểu mẫu đăng ký với kiểm tra dữ liệu khi rời ô nhập và khi gửi |
 | [18](ex18/index.html) | Bài viết “Bông điên điển” với bố cục Grid và danh sách ẩm thực hai cột |
+| [19](ex19/index.html) | Trang địa danh “Mũi Né – Huyền bí và quyến rũ” với ảnh và bài viết hai cột |
 | [25](ex25/index.html) | Trang giới thiệu du lịch dùng Bootstrap 5 |
 
 ## Cài đặt
@@ -37,21 +38,23 @@ cd cse122-2551261098
 
 ## Cách sử dụng
 
-Mở `index.html` trong thư mục bài muốn xem bằng trình duyệt. Ví dụ, mở `ex18/index.html` để xem bài viết “Bông điên điển”. Nếu muốn chạy qua máy chủ cục bộ, dùng:
+Mở `index.html` trong thư mục bài muốn xem bằng trình duyệt. Ví dụ, mở `ex19/index.html` để xem trang địa danh Mũi Né. Nếu muốn chạy qua máy chủ cục bộ, dùng:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Rồi truy cập `http://localhost:8000/ex18/`. Thay `ex18` bằng số bài khác để xem bài tương ứng. Bài 25 tải Bootstrap từ CDN nên cần kết nối Internet để hiển thị đầy đủ giao diện.
+Rồi truy cập `http://localhost:8000/ex19/`. Thay `ex19` bằng số bài khác để xem bài tương ứng. Bài 25 tải Bootstrap từ CDN nên cần kết nối Internet để hiển thị đầy đủ giao diện.
 
 Ở Bài 15, nhập biểu thức bằng các phím trên màn hình hoặc bàn phím. Nhấn `Enter` để tính, `Escape` để xóa. Phím `%` thực hiện phép chia lấy dư.
 
 Ở Bài 16, nhập tên việc rồi nhấn `Thêm` hoặc `Enter`; đánh dấu việc đã xong hoặc nhấn `Xóa` để bỏ việc. Số việc chưa hoàn thành tự cập nhật.
 
-Ở Bài 17, điền họ tên, email, mật khẩu và xác nhận mật khẩu. Biểu mẫu báo lỗi ngay dưới từng ô khi nhập và kiểm tra lại tất cả các ô khi nhấn `Đăng ký`.
+Ở Bài 17, điền họ tên, email, mật khẩu và xác nhận mật khẩu. Biểu mẫu kiểm tra từng ô sau khi rời ô nhập, cập nhật thông báo sau một khoảng dừng ngắn khi sửa dữ liệu, rồi kiểm tra toàn bộ khi nhấn `Đăng ký`. Khi hợp lệ, các ô được đặt lại.
 
 Ở Bài 18, bài viết có hai cột theo tỉ lệ 2:1; hộp “Hương vị miền Nam” chia danh sách thành hai cột. Trên màn hình nhỏ, nội dung tự xếp thành một cột.
+
+Ở Bài 19, ảnh đồi cát rộng 300px nằm bên trái bài viết. Tiêu đề có bóng chữ, khung bài viết có viền nét đứt và các địa danh được tô nổi bật. Trên màn hình nhỏ, ảnh xếp phía trên bài viết.
 
 ## Ảnh minh họa
 
@@ -61,15 +64,26 @@ Rồi truy cập `http://localhost:8000/ex18/`. Thay `ex18` bằng số bài kh�
 
 [Nguồn và giấy phép ảnh](ex14/images/credits.txt).
 
+Hai ảnh chụp biểu mẫu Bài 17 ở trạng thái lỗi và trạng thái gửi hợp lệ sau khi đặt lại các ô:
+
+<img src="ex17/images/form-error.png" alt="Biểu mẫu Bài 17 hiển thị lỗi ở bốn ô nhập" width="450" height="380">
+<img src="ex17/images/form-success.png" alt="Biểu mẫu Bài 17 báo hợp lệ và đã xóa dữ liệu trong các ô" width="450" height="380">
+
 Ảnh bông điên điển được dùng trong [Bài 18](ex18/index.html):
 
 <img src="ex18/images/Diendien.jpg" alt="Bông điên điển vàng trong bài viết mùa nước nổi" width="240" height="320">
 
 [Nguồn và giấy phép ảnh](ex18/images/credits.txt).
 
+Ảnh chụp giao diện [Bài 19](ex19/index.html):
+
+<img src="ex19/images/demo.png" alt="Giao diện Bài 19 với ảnh đồi cát bên trái và bài viết Mũi Né bên phải" width="640" height="360">
+
+[Nguồn và giấy phép ảnh đồi cát](ex19/images/credits.txt).
+
 ## Cấu trúc thư mục
 
-Các bài có `index.html` và `css/style.css`. Bài 12–17 có thêm `js/script.js`; ảnh dùng trong bài được đặt tại thư mục `images/` của chính bài đó. Bài 18 tuân theo cấu trúc `ex18/index.html`, `ex18/css/style.css` và `ex18/images/`.
+Các bài có `index.html` và `css/style.css`. Bài 12–17 có thêm `js/script.js`; ảnh dùng trong bài được đặt tại thư mục `images/` của chính bài đó. Bài 18–19 cũng tuân theo cấu trúc này.
 
 ## Tác giả và liên hệ
 
