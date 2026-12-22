@@ -1,0 +1,149 @@
+:root {
+    --page-background: #ffffff;
+    --text-color: #202020;
+    --accent-color: #e65100;
+    --food-border: #2e7d32;
+    --food-background: #f4fbf4;
+    --muted-color: #606060;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--page-background);
+    color: var(--text-color);
+    font-family: "Times New Roman", Georgia, serif;
+}
+
+.page {
+    width: min(100%, 960px);
+    margin: 0 auto;
+    padding: 44px 24px;
+}
+
+.article-header h1 {
+    margin: 0 0 18px;
+    color: var(--accent-color);
+    font-size: 30px;
+    line-height: 1.1;
+}
+
+.article-header h1 span {
+    display: block;
+    margin-top: 2px;
+    font-size: 0.6em;
+    font-weight: 400;
+}
+
+.cot-bai {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.article-copy p {
+    margin: 0 0 16px;
+    font-size: 16px;
+    line-height: 1.55;
+    text-align: justify;
+}
+
+.article-copy p:first-of-type::first-letter {
+    float: left;
+    margin: 0.1rem 0.35rem 0 0;
+    color: var(--accent-color);
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 0.85;
+}
+
+.article-photo {
+    margin: 0;
+    transition: transform 200ms ease;
+}
+
+.article-photo img {
+    display: block;
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    object-position: center 58%;
+    border-radius: 8px;
+}
+
+.article-photo:hover {
+    transform: scale(1.02);
+}
+
+.article-photo figcaption {
+    margin-top: 6px;
+    color: var(--muted-color);
+    font-size: 12px;
+    line-height: 1.35;
+}
+
+.article-photo figcaption a {
+    color: inherit;
+}
+
+.southern-food {
+    margin-top: 18px;
+    padding: 14px 18px;
+    border: 2px solid var(--food-border);
+    border-radius: 8px;
+    background: var(--food-background);
+}
+
+.southern-food h2 {
+    margin: 0 0 8px;
+    color: var(--food-border);
+    font-size: 18px;
+    font-style: italic;
+}
+
+.southern-food ul {
+    columns: 2;
+    column-gap: 24px;
+    margin: 0;
+    padding-left: 22px;
+}
+
+.southern-food li {
+    break-inside: avoid;
+    margin-bottom: 6px;
+    line-height: 1.4;
+}
+
+@media (max-width: 640px) {
+    .page {
+        padding: 28px 18px;
+    }
+
+    .cot-bai {
+        grid-template-columns: 1fr;
+    }
+
+    .article-photo {
+        width: min(100%, 420px);
+    }
+}
+
+@media (max-width: 420px) {
+    .southern-food ul {
+        columns: 1;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .article-photo {
+        transition: none;
+    }
+
+    .article-photo:hover {
+        transform: none;
+    }
+}
