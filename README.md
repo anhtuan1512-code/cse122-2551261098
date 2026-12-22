@@ -25,6 +25,7 @@ Kho lưu các bài tập thực hành HTML, CSS và JavaScript của học phầ
 | [17](ex17/index.html) | Biểu mẫu đăng ký với kiểm tra dữ liệu khi rời ô nhập và khi gửi |
 | [18](ex18/index.html) | Bài viết “Bông điên điển” với bố cục Grid và danh sách ẩm thực hai cột |
 | [19](ex19/index.html) | Trang địa danh “Mũi Né – Huyền bí và quyến rũ” với ảnh và bài viết hai cột |
+| [20](ex20/index.html) | Phòng thí nghiệm 13 hiệu ứng ảnh bằng CSS3 và SVG Filter |
 | [25](ex25/index.html) | Trang giới thiệu du lịch dùng Bootstrap 5 |
 
 ## Cài đặt
@@ -38,13 +39,13 @@ cd cse122-2551261098
 
 ## Cách sử dụng
 
-Mở `index.html` trong thư mục bài muốn xem bằng trình duyệt. Ví dụ, mở `ex19/index.html` để xem trang địa danh Mũi Né. Nếu muốn chạy qua máy chủ cục bộ, dùng:
+Mở `index.html` trong thư mục bài muốn xem bằng trình duyệt. Ví dụ, mở `ex20/index.html` để thử các hiệu ứng ảnh. Nếu muốn chạy qua máy chủ cục bộ, dùng:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Rồi truy cập `http://localhost:8000/ex19/`. Thay `ex19` bằng số bài khác để xem bài tương ứng. Bài 25 tải Bootstrap từ CDN nên cần kết nối Internet để hiển thị đầy đủ giao diện.
+Rồi truy cập `http://localhost:8000/ex20/`. Thay `ex20` bằng số bài khác để xem bài tương ứng. Bài 25 tải Bootstrap từ CDN nên cần kết nối Internet để hiển thị đầy đủ giao diện.
 
 Ở Bài 15, nhập biểu thức bằng các phím trên màn hình hoặc bàn phím. Nhấn `Enter` để tính, `Escape` để xóa. Phím `%` thực hiện phép chia lấy dư.
 
@@ -55,6 +56,8 @@ Rồi truy cập `http://localhost:8000/ex19/`. Thay `ex19` bằng số bài kh�
 Ở Bài 18, bài viết có hai cột theo tỉ lệ 2:1; hộp “Hương vị miền Nam” chia danh sách thành hai cột. Trên màn hình nhỏ, nội dung tự xếp thành một cột.
 
 Ở Bài 19, ảnh đồi cát rộng 300px nằm bên trái bài viết. Tiêu đề có bóng chữ, khung bài viết có viền nét đứt và các địa danh được tô nổi bật. Trên màn hình nhỏ, ảnh xếp phía trên bài viết.
+
+Ở Bài 20, nhấn một trong 13 nút để đổi hiệu ứng trên ảnh hoa hồng. Gray được chọn sẵn; Wave dùng bộ lọc SVG, còn các hiệu ứng khác dùng CSS `filter`, `transform`, `box-shadow` hoặc `mask-image`.
 
 ## Ảnh minh họa
 
@@ -81,9 +84,16 @@ Hai ảnh chụp biểu mẫu Bài 17 ở trạng thái lỗi và trạng thái 
 
 [Nguồn và giấy phép ảnh đồi cát](ex19/images/credits.txt).
 
+Ảnh chụp [Bài 20](ex20/index.html) với Gray mặc định và sau khi chọn Wave:
+
+<img src="ex20/images/demo-gray.png" alt="Phòng thí nghiệm ảnh với nút Gray đang được chọn" width="500" height="300">
+<img src="ex20/images/demo-wave.png" alt="Phòng thí nghiệm ảnh với nút Wave đang được chọn" width="500" height="300">
+
+[Nguồn và giấy phép ảnh hoa hồng](ex20/images/credits.txt).
+
 ## Cấu trúc thư mục
 
-Các bài có `index.html` và `css/style.css`. Bài 12–17 có thêm `js/script.js`; ảnh dùng trong bài được đặt tại thư mục `images/` của chính bài đó. Bài 18–19 cũng tuân theo cấu trúc này.
+Các bài có `index.html` và `css/style.css`. Bài 12–17 và Bài 20 có thêm `js/script.js`; ảnh dùng trong bài được đặt tại thư mục `images/` của chính bài đó.
 
 ## Tác giả và liên hệ
 
