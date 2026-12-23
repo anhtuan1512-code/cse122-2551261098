@@ -33,6 +33,7 @@ Kho lưu các bài tập thực hành HTML, CSS và JavaScript của học phầ
 | [25](ex25/index.html) | Trang giới thiệu du lịch dùng Bootstrap 5 |
 | [26](ex26/index.html) | Biểu mẫu đăng ký CLB Lập trình Web với Bootstrap 6 và JavaScript |
 | [27](ex27/index.html) | Danh lam thắng cảnh với Card, Dialog và Accordion trong Bootstrap 6 |
+| [28](ex28/index.html) | Khám phá điểm đến với Carousel và Tabs trong Bootstrap 6 |
 
 ## Cài đặt
 
@@ -51,7 +52,7 @@ Mở `index.html` trong thư mục bài muốn xem bằng trình duyệt. Ví d�
 python3 -m http.server 8000
 ```
 
-Rồi truy cập `http://localhost:8000/ex20/`. Thay `ex20` bằng số bài khác để xem bài tương ứng. Các bài 25–27 tải Bootstrap từ CDN nên cần kết nối Internet để hiển thị đầy đủ giao diện.
+Rồi truy cập `http://localhost:8000/ex20/`. Thay `ex20` bằng số bài khác để xem bài tương ứng. Các bài 25–28 tải Bootstrap từ CDN nên cần kết nối Internet để hiển thị đầy đủ giao diện.
 
 Ở Bài 15, nhập biểu thức bằng các phím trên màn hình hoặc bàn phím. Nhấn `Enter` để tính, `Escape` để xóa. Phím `%` thực hiện phép chia lấy dư.
 
@@ -76,6 +77,10 @@ Mở [Bài 26](http://localhost:8000/ex26/) sau khi chạy máy chủ ở trên.
 ### Bài 27 — Danh lam thắng cảnh
 
 Mở [Bài 27](http://localhost:8000/ex27/) và chọn **Chi tiết** trên từng thẻ để xem lịch trình và giá minh họa. Nhấn **Đóng** hoặc phím Esc để quay lại. Chọn **Chi phí dự kiến** để mở phần chi phí và thu gọn phần kinh nghiệm du lịch. Xem [nguồn và giấy phép ảnh](ex27/images/credits.txt).
+
+### Bài 28 — Khám phá điểm đến
+
+Mở [Bài 28](http://localhost:8000/ex28/) để xem ba ảnh tự chuyển. Dùng mũi tên hoặc chọn một trong ba dấu tròn để chuyển ảnh. Chọn **Giới thiệu**, **Lịch trình** hoặc **Chi phí** để xem thông tin tương ứng. Xem [nguồn và giấy phép ảnh](ex28/images/credits.txt).
 
 ## Ảnh minh họa
 
