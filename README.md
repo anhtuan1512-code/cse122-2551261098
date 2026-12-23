@@ -32,6 +32,7 @@ Kho lưu các bài tập thực hành HTML, CSS và JavaScript của học phầ
 | [24](ex24/index.html) | Bảng giá ba gói khoá học với CSS Grid và Flexbox |
 | [25](ex25/index.html) | Trang giới thiệu du lịch dùng Bootstrap 5 |
 | [26](ex26/index.html) | Biểu mẫu đăng ký CLB Lập trình Web với Bootstrap 6 và JavaScript |
+| [27](ex27/index.html) | Danh lam thắng cảnh với Card, Dialog và Accordion trong Bootstrap 6 |
 
 ## Cài đặt
 
@@ -50,7 +51,7 @@ Mở `index.html` trong thư mục bài muốn xem bằng trình duyệt. Ví d�
 python3 -m http.server 8000
 ```
 
-Rồi truy cập `http://localhost:8000/ex20/`. Thay `ex20` bằng số bài khác để xem bài tương ứng. Bài 25 và 26 tải Bootstrap từ CDN nên cần kết nối Internet để hiển thị đầy đủ giao diện.
+Rồi truy cập `http://localhost:8000/ex20/`. Thay `ex20` bằng số bài khác để xem bài tương ứng. Các bài 25–27 tải Bootstrap từ CDN nên cần kết nối Internet để hiển thị đầy đủ giao diện.
 
 Ở Bài 15, nhập biểu thức bằng các phím trên màn hình hoặc bàn phím. Nhấn `Enter` để tính, `Escape` để xóa. Phím `%` thực hiện phép chia lấy dư.
 
@@ -71,6 +72,10 @@ Mở [Bài 26](http://localhost:8000/ex26/) sau khi chạy máy chủ ở trên.
 1. Nhập họ tên, mã sinh viên và email, sau đó chọn lớp và kỹ năng yêu thích.
 2. Điền mục tiêu nếu muốn. Đánh dấu cam kết rồi nhấn **Đăng ký ngay** để xem kết quả ngay dưới biểu mẫu. Dữ liệu chỉ được xử lý trong trình duyệt.
 3. Nhấn **Nhập lại** để khôi phục các lựa chọn mặc định và ẩn kết quả.
+
+### Bài 27 — Danh lam thắng cảnh
+
+Mở [Bài 27](http://localhost:8000/ex27/) và chọn **Chi tiết** trên từng thẻ để xem lịch trình và giá minh họa. Nhấn **Đóng** hoặc phím Esc để quay lại. Chọn **Chi phí dự kiến** để mở phần chi phí và thu gọn phần kinh nghiệm du lịch. Xem [nguồn và giấy phép ảnh](ex27/images/credits.txt).
 
 ## Ảnh minh họa
 
