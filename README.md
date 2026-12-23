@@ -35,6 +35,7 @@ Kho lưu các bài tập thực hành HTML, CSS và JavaScript của học phầ
 | [27](ex27/index.html) | Danh lam thắng cảnh với Card, Dialog và Accordion trong Bootstrap 6 |
 | [28](ex28/index.html) | Khám phá điểm đến với Carousel và Tabs trong Bootstrap 6 |
 | [29](ex29/index.html) | Bảng kết quả học tập, huy hiệu trạng thái và phân trang với Bootstrap 6 |
+| [30](ex30/index.html) | Bảng điều khiển quản trị học phần Web với Bootstrap 6 |
 
 ## Cài đặt
 
@@ -53,7 +54,7 @@ Mở `index.html` trong thư mục bài muốn xem bằng trình duyệt. Ví d�
 python3 -m http.server 8000
 ```
 
-Rồi truy cập `http://localhost:8000/ex20/`. Thay `ex20` bằng số bài khác để xem bài tương ứng. Các bài 25–29 tải Bootstrap từ CDN nên cần kết nối Internet để hiển thị đầy đủ giao diện.
+Rồi truy cập `http://localhost:8000/ex20/`. Thay `ex20` bằng số bài khác để xem bài tương ứng. Các bài 25–30 tải Bootstrap từ CDN nên cần kết nối Internet để hiển thị đầy đủ giao diện.
 
 Ở Bài 15, nhập biểu thức bằng các phím trên màn hình hoặc bàn phím. Nhấn `Enter` để tính, `Escape` để xóa. Phím `%` thực hiện phép chia lấy dư.
 
@@ -86,6 +87,10 @@ Mở [Bài 28](http://localhost:8000/ex28/) để xem ba ảnh tự chuyển. D�
 ### Bài 29 — Bảng kết quả học tập
 
 Mở [Bài 29](http://localhost:8000/ex29/) để xem kết quả của năm sinh viên. Trên màn hình hẹp, cuộn ngang trong bảng để xem các cột bên phải. Chọn số trang hoặc dùng **Trước** và **Sau** để đổi trang đang được đánh dấu. Phần phân trang minh họa trạng thái lựa chọn với cùng năm dòng dữ liệu trong đề.
+
+### Bài 30 — Bảng điều khiển quản trị
+
+Mở [Bài 30](http://localhost:8000/ex30/) để xem số sinh viên, tình hình nộp bài, điểm trung bình và tiến độ bốn chương. Dưới 768px, menu nằm trên phần nội dung và mỗi thẻ thống kê chiếm một hàng. Trang dùng dữ liệu mẫu. Các mục quản trị và nút **+ Thêm bài tập** chỉ minh họa giao diện.
 
 ## Ảnh minh họa
 
