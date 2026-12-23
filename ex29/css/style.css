@@ -1,0 +1,16 @@
+.table {
+    min-width: 660px;
+}
+
+.table th,
+.table td,
+.badge-lg {
+    white-space: nowrap;
+}
+
+@media (max-width: 480px) {
+    .card-body > .d-flex {
+        flex-wrap: wrap;
+        gap: 0.75rem;
+    }
+}
