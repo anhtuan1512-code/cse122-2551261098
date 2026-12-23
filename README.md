@@ -26,6 +26,7 @@ Kho lưu các bài tập thực hành HTML, CSS và JavaScript của học phầ
 | [18](ex18/index.html) | Bài viết “Bông điên điển” với bố cục Grid và danh sách ẩm thực hai cột |
 | [19](ex19/index.html) | Trang địa danh “Mũi Né – Huyền bí và quyến rũ” với ảnh và bài viết hai cột |
 | [20](ex20/index.html) | Phòng thí nghiệm 13 hiệu ứng ảnh bằng CSS3 và SVG Filter |
+| [21](ex21/index.html) | Cổng thông tin 4 vùng với CSS Grid Areas |
 | [25](ex25/index.html) | Trang giới thiệu du lịch dùng Bootstrap 5 |
 
 ## Cài đặt
