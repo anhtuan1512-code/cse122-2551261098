@@ -34,6 +34,7 @@ Kho lưu các bài tập thực hành HTML, CSS và JavaScript của học phầ
 | [26](ex26/index.html) | Biểu mẫu đăng ký CLB Lập trình Web với Bootstrap 6 và JavaScript |
 | [27](ex27/index.html) | Danh lam thắng cảnh với Card, Dialog và Accordion trong Bootstrap 6 |
 | [28](ex28/index.html) | Khám phá điểm đến với Carousel và Tabs trong Bootstrap 6 |
+| [29](ex29/index.html) | Bảng kết quả học tập, huy hiệu trạng thái và phân trang với Bootstrap 6 |
 
 ## Cài đặt
 
@@ -52,7 +53,7 @@ Mở `index.html` trong thư mục bài muốn xem bằng trình duyệt. Ví d�
 python3 -m http.server 8000
 ```
 
-Rồi truy cập `http://localhost:8000/ex20/`. Thay `ex20` bằng số bài khác để xem bài tương ứng. Các bài 25–28 tải Bootstrap từ CDN nên cần kết nối Internet để hiển thị đầy đủ giao diện.
+Rồi truy cập `http://localhost:8000/ex20/`. Thay `ex20` bằng số bài khác để xem bài tương ứng. Các bài 25–29 tải Bootstrap từ CDN nên cần kết nối Internet để hiển thị đầy đủ giao diện.
 
 Ở Bài 15, nhập biểu thức bằng các phím trên màn hình hoặc bàn phím. Nhấn `Enter` để tính, `Escape` để xóa. Phím `%` thực hiện phép chia lấy dư.
 
@@ -81,6 +82,10 @@ Mở [Bài 27](http://localhost:8000/ex27/) và chọn **Chi tiết** trên từ
 ### Bài 28 — Khám phá điểm đến
 
 Mở [Bài 28](http://localhost:8000/ex28/) để xem ba ảnh tự chuyển. Dùng mũi tên hoặc chọn một trong ba dấu tròn để chuyển ảnh. Chọn **Giới thiệu**, **Lịch trình** hoặc **Chi phí** để xem thông tin tương ứng. Xem [nguồn và giấy phép ảnh](ex28/images/credits.txt).
+
+### Bài 29 — Bảng kết quả học tập
+
+Mở [Bài 29](http://localhost:8000/ex29/) để xem kết quả của năm sinh viên. Trên màn hình hẹp, cuộn ngang trong bảng để xem các cột bên phải. Chọn số trang hoặc dùng **Trước** và **Sau** để đổi trang đang được đánh dấu. Phần phân trang minh họa trạng thái lựa chọn với cùng năm dòng dữ liệu trong đề.
 
 ## Ảnh minh họa
 
