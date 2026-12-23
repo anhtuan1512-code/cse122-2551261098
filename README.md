@@ -27,6 +27,7 @@ Kho lưu các bài tập thực hành HTML, CSS và JavaScript của học phầ
 | [19](ex19/index.html) | Trang địa danh “Mũi Né – Huyền bí và quyến rũ” với ảnh và bài viết hai cột |
 | [20](ex20/index.html) | Phòng thí nghiệm 13 hiệu ứng ảnh bằng CSS3 và SVG Filter |
 | [21](ex21/index.html) | Cổng thông tin 4 vùng với CSS Grid Areas |
+| [22](ex22/index.html) | Chuyển đổi giao diện sáng và tối với CSS Variables và JavaScript |
 | [25](ex25/index.html) | Trang giới thiệu du lịch dùng Bootstrap 5 |
 
 ## Cài đặt
