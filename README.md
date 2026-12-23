@@ -28,7 +28,10 @@ Kho lưu các bài tập thực hành HTML, CSS và JavaScript của học phầ
 | [20](ex20/index.html) | Phòng thí nghiệm 13 hiệu ứng ảnh bằng CSS3 và SVG Filter |
 | [21](ex21/index.html) | Cổng thông tin 4 vùng với CSS Grid Areas |
 | [22](ex22/index.html) | Chuyển đổi giao diện sáng và tối với CSS Variables và JavaScript |
+| [23](ex23/index.html) | Thư viện ảnh với hiệu ứng phóng to khi rê chuột |
+| [24](ex24/index.html) | Bảng giá ba gói khoá học với CSS Grid và Flexbox |
 | [25](ex25/index.html) | Trang giới thiệu du lịch dùng Bootstrap 5 |
+| [26](ex26/index.html) | Biểu mẫu đăng ký CLB Lập trình Web với Bootstrap 6 và JavaScript |
 
 ## Cài đặt
 
@@ -47,7 +50,7 @@ Mở `index.html` trong thư mục bài muốn xem bằng trình duyệt. Ví d�
 python3 -m http.server 8000
 ```
 
-Rồi truy cập `http://localhost:8000/ex20/`. Thay `ex20` bằng số bài khác để xem bài tương ứng. Bài 25 tải Bootstrap từ CDN nên cần kết nối Internet để hiển thị đầy đủ giao diện.
+Rồi truy cập `http://localhost:8000/ex20/`. Thay `ex20` bằng số bài khác để xem bài tương ứng. Bài 25 và 26 tải Bootstrap từ CDN nên cần kết nối Internet để hiển thị đầy đủ giao diện.
 
 Ở Bài 15, nhập biểu thức bằng các phím trên màn hình hoặc bàn phím. Nhấn `Enter` để tính, `Escape` để xóa. Phím `%` thực hiện phép chia lấy dư.
 
@@ -61,7 +64,20 @@ Rồi truy cập `http://localhost:8000/ex20/`. Thay `ex20` bằng số bài kh�
 
 Ở Bài 20, nhấn một trong 13 nút để đổi hiệu ứng trên ảnh hoa hồng. Gray được chọn sẵn; Wave dùng bộ lọc SVG, còn các hiệu ứng khác dùng CSS `filter`, `transform`, `box-shadow` hoặc `mask-image`.
 
+### Bài 26 — Đăng ký CLB Lập trình Web
+
+Mở [Bài 26](http://localhost:8000/ex26/) sau khi chạy máy chủ ở trên. Trang dùng Bootstrap 6.0.0-alpha.2 từ jsDelivr. Từ 768px, bốn trường đầu xếp thành hai cột. Trên màn hình nhỏ hơn, mỗi trường chiếm một hàng.
+
+1. Nhập họ tên, mã sinh viên và email, sau đó chọn lớp và kỹ năng yêu thích.
+2. Điền mục tiêu nếu muốn. Đánh dấu cam kết rồi nhấn **Đăng ký ngay** để xem kết quả ngay dưới biểu mẫu. Dữ liệu chỉ được xử lý trong trình duyệt.
+3. Nhấn **Nhập lại** để khôi phục các lựa chọn mặc định và ẩn kết quả.
+
 ## Ảnh minh họa
+
+Biểu mẫu Bài 26 trên Chrome ở độ rộng 1280px
+
+![Biểu mẫu đăng ký CLB Lập trình Web](ex26/images/demo.png)
+
 
 Ảnh Vịnh Hạ Long được dùng trong [Bài 14](ex14/index.html):
 
@@ -95,7 +111,7 @@ Hai ảnh chụp biểu mẫu Bài 17 ở trạng thái lỗi và trạng thái 
 
 ## Cấu trúc thư mục
 
-Các bài có `index.html` và `css/style.css`. Bài 12–17 và Bài 20 có thêm `js/script.js`; ảnh dùng trong bài được đặt tại thư mục `images/` của chính bài đó.
+Các bài có `index.html` và `css/style.css`. Các bài có JavaScript như Bài 26 dùng `js/script.js`. Hình dùng trong bài được đặt tại thư mục `images/` của chính bài đó.
 
 ## Tác giả và liên hệ
 
